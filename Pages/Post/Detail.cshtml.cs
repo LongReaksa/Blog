@@ -1,15 +1,19 @@
 using BlogPost.Models;
-using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.AspNetCore.Mvc.RazorPages;
 using Microsoft.EntityFrameworkCore;
 
 namespace BlogPost.Pages.Post
 {
-    [Authorize]
-    public class DetailModel(AppDbContext _db) : PageModel
+    public class DetailModel : PageModel
     {
-        [BindProperty]
+        private readonly AppDbContext _db;
+
+        public DetailModel(AppDbContext db)
+        {
+            _db = db;
+        }
+
         public PostEntity? Post { get; set; }
 
         public async Task<IActionResult> OnGetAsync(int id)
@@ -21,7 +25,7 @@ namespace BlogPost.Pages.Post
 
             if (Post == null)
             {
-                return NotFound(); // Or redirect to a custom "Not Found" page
+                return NotFound();
             }
 
             return Page();

@@ -257,6 +257,22 @@
       "PackagePath": "staticwebassets/lib/jquery/dist/jquery.slim.min.map"
     },
     {
+      "Id": "/home/reaksa/Documents/ASP/blog-asp-dot-net/BlogPost/wwwroot/uploads/360_F_1133415400_4v7cVNMbLL6anWBNcuYeNbuZ87BN9JvS_00571eda-6d42-4fc4-b638-0b278c17c1e8.webp",
+      "PackagePath": "staticwebassets/uploads/360_F_1133415400_4v7cVNMbLL6anWBNcuYeNbuZ87BN9JvS_00571eda-6d42-4fc4-b638-0b278c17c1e8.webp"
+    },
+    {
+      "Id": "/home/reaksa/Documents/ASP/blog-asp-dot-net/BlogPost/wwwroot/uploads/37b660cb40988dda83c8d345f62c83da_8c8f612a-e6ed-4f26-bc49-aaf84d95e790.webp",
+      "PackagePath": "staticwebassets/uploads/37b660cb40988dda83c8d345f62c83da_8c8f612a-e6ed-4f26-bc49-aaf84d95e790.webp"
+    },
+    {
+      "Id": "/home/reaksa/Documents/ASP/blog-asp-dot-net/BlogPost/wwwroot/uploads/Bitmap-MEDIUM_NET-Core-Logo_2colors_Square_Boxed_RGB_0a74c747-282e-476a-8bdc-54adae8c47c6.webp",
+      "PackagePath": "staticwebassets/uploads/Bitmap-MEDIUM_NET-Core-Logo_2colors_Square_Boxed_RGB_0a74c747-282e-476a-8bdc-54adae8c47c6.webp"
+    },
+    {
+      "Id": "/home/reaksa/Documents/ASP/blog-asp-dot-net/BlogPost/wwwroot/uploads/depositphotos_40045803-stock-photo-step-by-step-chalk-illustration.webp",
+      "PackagePath": "staticwebassets/uploads/depositphotos_40045803-stock-photo-step-by-step-chalk-illustration.webp"
+    },
+    {
       "Id": "obj/Debug/net8.0/staticwebassets/msbuild.BlogPost.Microsoft.AspNetCore.StaticWebAssetEndpoints.props",
       "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssetEndpoints.props"
     },

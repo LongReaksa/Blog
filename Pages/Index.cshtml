@@ -1,43 +1,57 @@
 ﻿@page
-@model IndexModel
+@model BlogPost.Pages.IndexModel
 @{
     ViewData["Title"] = "Home page";
 }
 
 <div class="container mt-5">
-    <div class="row">
-        <!-- Blog entries-->
+    <div class="row blog-layout">
         <div class="col-lg-8">
-            <!-- Nested row for non-featured blog posts-->
-            <div class="row">
-                <div class="col-lg-12">
-                    <!-- Featured blog post-->
-                    <div class="card mb-4">
-                        <a href="./blog.html">
-                            <img class="card-img-top"
-                                 src="https://dummyimage.com/850x350/dee2e6/6c757d.jpg"
-                                 alt="..." />
-                        </a>
-                        <div class="card-body">
-                            <div class="small text-muted">January 1, 2022</div>
-                            <h2 class="card-title">Featured Post Title</h2>
-                            <p class="card-text">
-                                Lorem ipsum dolor sit amet, consectetur adipisicing elit.
-                                Reiciendis aliquid atque, nulla? Quos cum ex quis soluta, a
-                                laboriosam. Dicta expedita corporis animi vero voluptate
-                                voluptatibus possimus, veniam magni quis!
-                            </p>
-                            <a class="btn btn-primary" href="./blog.html">Read more →</a>
+            <!-- Search Form -->
+            <form method="post" asp-page-handler="Search">
+                <div class="card mb-4">
+                    <div class="card-header">Search</div>
+                    <div class="card-body">
+                        <div class="input-group">
+                            <input asp-for="SearchText"
+                                   class="form-control"
+                                   placeholder="Enter search term..."
+                                   aria-label="Search" />
+                            <button class="btn btn-primary" type="submit">Go!</button>
                         </div>
                     </div>
                 </div>
+            </form>
 
+            @if (!string.IsNullOrWhiteSpace(Model.SearchText))
+            {
+                <p class="text-muted">Showing results for: <strong>@Model.SearchText</strong></p>
+            }
+
+            <!-- Featured blog post -->
+            <div class="card mb-4">
+                <img class="card-img-top"
+                     src="/uploads/depositphotos_40045803-stock-photo-step-by-step-chalk-illustration.webp"
+                     alt="Featured image" />
+                <div class="card-body">
+                    <div class="small text-muted">January 1, 2022</div>
+                    <h2 class="card-title">STEP BLOG</h2>
+                    <p class="card-text">
+                        Lorem ipsum dolor sit amet, consectetur adipisicing elit.
+                        Reiciendis aliquid atque, nulla? Quos cum ex quis soluta, a
+                        laboriosam. Dicta expedita corporis animi vero voluptate
+                        voluptatibus possimus, veniam magni quis!
+                    </p>
+                </div>
+            </div>
+
+            <!-- Blog posts -->
+            <div class="row">
                 @foreach (var post in Model.Posts)
                 {
                     <div class="col-lg-6">
-                        <!-- Blog post-->
                         <div class="card mb-4">
-                            <a href="./blog.html">
+                            <a asp-page="/Post/Detail" asp-route-id="@post.Id">
                                 <div class="ratio ratio-16x9">
                                     @if (!string.IsNullOrEmpty(post.Thumbnail))
                                     {
@@ -48,86 +62,19 @@
                                     else
                                     {
                                         <img class="card-img-top object-fit-cover"
-                                             src="~/uploads/no-image.jpeg" 
+                                             src="~/uploads/no-image.jpeg"
                                              alt="no image" />
                                     }
                                 </div>
                             </a>
                             <div class="card-body">
-                                @* <div class="small text-muted">August 21st, 2025</div> *@
                                 <h2 class="card-title h4 limit-to-2-lines">@post.Title</h2>
-                                <p class="card-text limit-to-3-lines">
-                                    @post.Content
-                                </p>
+                                <p class="card-text limit-to-3-lines">@post.Content</p>
                                 <a asp-page="/Post/Detail" asp-route-id="@post.Id" class="btn btn-primary">Read more →</a>
                             </div>
                         </div>
                     </div>
                 }
-            </div>
-
-            <!-- Pagination-->
-            <nav aria-label="Pagination">
-                <hr class="my-0" />
-                <ul class="pagination justify-content-center my-4">
-                    <li class="page-item disabled">
-                        <a class="page-link" href="#" tabindex="-1" aria-disabled="true">Newer</a>
-                    </li>
-                    @* @for(int i=1; i<=Model.TotalPagination; i++)
-                    {
-                        <li class="page-item" aria-current="page">
-                            <a asp-route-page="@i" class="page-link" href="#!">@i</a>
-                        </li>
-                    } *@
-
-                    <li class="page-item">
-                        <a class="page-link" href="#!">Older</a>
-                    </li>
-                </ul>
-            </nav>
-        </div>
-
-        <!-- Side widgets-->
-        <div class="col-lg-4">
-            <!-- Search widget-->
-            <div class="card mb-4">
-                <div class="card-header">Search</div>
-                <div class="card-body">
-                    <div class="input-group">
-                        <input class="form-control"
-                               type="text"
-                               placeholder="Enter search term..."
-                               aria-label="Enter search term..."
-                               aria-describedby="button-search" />
-                        <button class="btn btn-primary"
-                                id="button-search"
-                                type="button">
-                            Go!
-                        </button>
-                    </div>
-                </div>
-            </div>
-            <!-- Tags widget-->
-            <div class="card mb-4">
-                <div class="card-header">Tags</div>
-                <div class="card-body">
-                    <div class="row">
-                        <div class="col-sm-6">
-                            <ul class="list-unstyled mb-0">
-                                <li><a href="#!">Web Design</a></li>
-                                <li><a href="#!">HTML</a></li>
-                                <li><a href="#!">Freebies</a></li>
-                            </ul>
-                        </div>
-                        <div class="col-sm-6">
-                            <ul class="list-unstyled mb-0">
-                                <li><a href="#!">JavaScript</a></li>
-                                <li><a href="#!">CSS</a></li>
-                                <li><a href="#!">Tutorials</a></li>
-                            </ul>
-                        </div>
-                    </div>
-                </div>
             </div>
         </div>
     </div>

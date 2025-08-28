@@ -10,7 +10,7 @@ namespace BlogPost.Pages.Category
     [Authorize]
     public class IndexModel(AppDbContext _db, UserManager<AppUser> _userManager) : PageModel
     {
-        public IEnumerable<CategoryEntity> Categories { get; set; }
+        public IEnumerable<CategoryEntity> Categories { get; set; } = new List<CategoryEntity>();
 
         [BindProperty]
         public string SearchText { get; set; } = "";
@@ -18,48 +18,43 @@ namespace BlogPost.Pages.Category
         public async Task OnGet()
         {
             var user = await GetAuthUser();
-
-            // get only the auth user's categories
-            // so that user can only manage their own categories
             Categories = await _db.Categories
                 .Where(c => c.UserId == user.Id)
                 .ToListAsync();
         }
 
-        // delete
+        public async Task<IActionResult> OnPostSearch()
+        {
+            var keyword = SearchText?.Trim();
+            var user = await GetAuthUser();
+
+            if (string.IsNullOrWhiteSpace(keyword))
+            {
+                return RedirectToPage();
+            }
+
+            Categories = await _db.Categories
+                .Where(c => c.UserId == user.Id &&
+                            EF.Functions.Like(c.Name, $"%{keyword}%"))
+                .ToListAsync();
+
+            return Page();
+        }
+
         public async Task<IActionResult> OnPost(int id)
         {
             var user = await GetAuthUser();
 
-            // make sure the categories belongs to the auth user, to delete it
-            var matchingCategory = await _db.Categories
-                .FirstAsync(c => c.Id == id && c.UserId == user.Id);
+            var category = await _db.Categories
+                .FirstOrDefaultAsync(c => c.Id == id && c.UserId == user.Id);
 
-            _db.Categories.Remove(matchingCategory);
-            await _db.SaveChangesAsync();
-
-            return RedirectToPage();
-        }
-
-        // search
-        public async Task<IActionResult> OnPostSearch()
-        {
-            if (string.IsNullOrEmpty(SearchText))
+            if (category != null)
             {
-                // RedirectToPage() will refresh page and call OnGet() again
-                return RedirectToPage();
+                _db.Categories.Remove(category);
+                await _db.SaveChangesAsync();
             }
 
-            var user = await GetAuthUser();
-
-            // able to search through own categories only
-            Categories = await _db.Categories
-                .Where(c => c.Name.Contains(SearchText) &&
-                            c.UserId == user.Id)
-                .ToListAsync();
-
-            // Page() will return to current page without page refresh
-            return Page();
+            return RedirectToPage();
         }
 
         private Task<AppUser> GetAuthUser()

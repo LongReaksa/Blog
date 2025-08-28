@@ -1,6 +1,6 @@
 {
   "Version": 1,
-  "Hash": "3xzUDll4pT74Gqg0p8rEhmLDRJ4u22/AAPOyJoA7gpE=",
+  "Hash": "EM/kH1ho0fEzFHhDYaC2xgcK8Si7QzSWjljeysaRMQg=",
   "Source": "BlogPost",
   "BasePath": "_content/BlogPost",
   "Mode": "Default",
@@ -17,10 +17,10 @@
   ],
   "Assets": [
     {
-      "Identity": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.11/staticwebassets/V5/css/site.css",
+      "Identity": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.19/staticwebassets/V5/css/site.css",
       "SourceId": "Microsoft.AspNetCore.Identity.UI",
       "SourceType": "Package",
-      "ContentRoot": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.11/staticwebassets/V5/",
+      "ContentRoot": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.19/staticwebassets/V5/",
       "BasePath": "Identity",
       "RelativePath": "css/site.css",
       "AssetKind": "All",
@@ -35,13 +35,13 @@
       "Integrity": "iIBjbvm5vITl1MTy8HKNN3NBvO3WBn8nJD7zOoyqoaU=",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.11/staticwebassets/V5/css/site.css"
+      "OriginalItemSpec": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.19/staticwebassets/V5/css/site.css"
     },
     {
-      "Identity": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.11/staticwebassets/V5/favicon.ico",
+      "Identity": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.19/staticwebassets/V5/favicon.ico",
       "SourceId": "Microsoft.AspNetCore.Identity.UI",
       "SourceType": "Package",
-      "ContentRoot": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.11/staticwebassets/V5/",
+      "ContentRoot": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.19/staticwebassets/V5/",
       "BasePath": "Identity",
       "RelativePath": "favicon.ico",
       "AssetKind": "All",
@@ -56,13 +56,13 @@
       "Integrity": "qU+KhVPK6oQw3UyjzAHU4xjRmCj3TLZUU/+39dni9E0=",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.11/staticwebassets/V5/favicon.ico"
+      "OriginalItemSpec": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.19/staticwebassets/V5/favicon.ico"
     },
     {
-      "Identity": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.11/staticwebassets/V5/js/site.js",
+      "Identity": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.19/staticwebassets/V5/js/site.js",
       "SourceId": "Microsoft.AspNetCore.Identity.UI",
       "SourceType": "Package",
-      "ContentRoot": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.11/staticwebassets/V5/",
+      "ContentRoot": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.19/staticwebassets/V5/",
       "BasePath": "Identity",
       "RelativePath": "js/site.js",
       "AssetKind": "All",
@@ -77,13 +77,13 @@
       "Integrity": "hRQyftXiu1lLX2P9Ly9xa4gHJgLeR1uGN5qegUobtGo=",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.11/staticwebassets/V5/js/site.js"
+      "OriginalItemSpec": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.19/staticwebassets/V5/js/site.js"
     },
     {
-      "Identity": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.11/staticwebassets/V5/lib/bootstrap/dist/css/bootstrap-grid.css",
+      "Identity": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.19/staticwebassets/V5/lib/bootstrap/dist/css/bootstrap-grid.css",
       "SourceId": "Microsoft.AspNetCore.Identity.UI",
       "SourceType": "Package",
-      "ContentRoot": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.11/staticwebassets/V5/",
+      "ContentRoot": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.19/staticwebassets/V5/",
       "BasePath": "Identity",
       "RelativePath": "lib/bootstrap/dist/css/bootstrap-grid.css",
       "AssetKind": "All",
@@ -98,13 +98,13 @@
       "Integrity": "JtktgiuQAd+AXerCnPMrHCDz1h5AtkH5tobvpuG7xZ4=",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.11/staticwebassets/V5/lib/bootstrap/dist/css/bootstrap-grid.css"
+      "OriginalItemSpec": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.19/staticwebassets/V5/lib/bootstrap/dist/css/bootstrap-grid.css"
     },
     {
-      "Identity": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.11/staticwebassets/V5/lib/bootstrap/dist/css/bootstrap-grid.css.map",
+      "Identity": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.19/staticwebassets/V5/lib/bootstrap/dist/css/bootstrap-grid.css.map",
       "SourceId": "Microsoft.AspNetCore.Identity.UI",
       "SourceType": "Package",
-      "ContentRoot": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.11/staticwebassets/V5/",
+      "ContentRoot": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.19/staticwebassets/V5/",
       "BasePath": "Identity",
       "RelativePath": "lib/bootstrap/dist/css/bootstrap-grid.css.map",
       "AssetKind": "All",
@@ -119,13 +119,13 @@
       "Integrity": "QO8cMbVkLiktUX1cHeXSUSe5nXMXUgyL9cjwnMyxPqc=",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.11/staticwebassets/V5/lib/bootstrap/dist/css/bootstrap-grid.css.map"
+      "OriginalItemSpec": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.19/staticwebassets/V5/lib/bootstrap/dist/css/bootstrap-grid.css.map"
     },
     {
-      "Identity": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.11/staticwebassets/V5/lib/bootstrap/dist/css/bootstrap-grid.min.css",
+      "Identity": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.19/staticwebassets/V5/lib/bootstrap/dist/css/bootstrap-grid.min.css",
       "SourceId": "Microsoft.AspNetCore.Identity.UI",
       "SourceType": "Package",
-      "ContentRoot": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.11/staticwebassets/V5/",
+      "ContentRoot": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.19/staticwebassets/V5/",
       "BasePath": "Identity",
       "RelativePath": "lib/bootstrap/dist/css/bootstrap-grid.min.css",
       "AssetKind": "All",
@@ -140,13 +140,13 @@
       "Integrity": "ysBT/JYxH9gcMnwxT4+MB4sPxOx/JMg9wi77FA13T9A=",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.11/staticwebassets/V5/lib/bootstrap/dist/css/bootstrap-grid.min.css"
+      "OriginalItemSpec": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.19/staticwebassets/V5/lib/bootstrap/dist/css/bootstrap-grid.min.css"
     },
     {
-      "Identity": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.11/staticwebassets/V5/lib/bootstrap/dist/css/bootstrap-grid.min.css.map",
+      "Identity": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.19/staticwebassets/V5/lib/bootstrap/dist/css/bootstrap-grid.min.css.map",
       "SourceId": "Microsoft.AspNetCore.Identity.UI",
       "SourceType": "Package",
-      "ContentRoot": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.11/staticwebassets/V5/",
+      "ContentRoot": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.19/staticwebassets/V5/",
       "BasePath": "Identity",
       "RelativePath": "lib/bootstrap/dist/css/bootstrap-grid.min.css.map",
       "AssetKind": "All",
@@ -161,13 +161,13 @@
       "Integrity": "72C/qDCGu+OwWeVA03bf9Ke0T8oIozCub0lfJkhzhvE=",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.11/staticwebassets/V5/lib/bootstrap/dist/css/bootstrap-grid.min.css.map"
+      "OriginalItemSpec": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.19/staticwebassets/V5/lib/bootstrap/dist/css/bootstrap-grid.min.css.map"
     },
     {
-      "Identity": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.11/staticwebassets/V5/lib/bootstrap/dist/css/bootstrap-grid.rtl.css",
+      "Identity": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.19/staticwebassets/V5/lib/bootstrap/dist/css/bootstrap-grid.rtl.css",
       "SourceId": "Microsoft.AspNetCore.Identity.UI",
       "SourceType": "Package",
-      "ContentRoot": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.11/staticwebassets/V5/",
+      "ContentRoot": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.19/staticwebassets/V5/",
       "BasePath": "Identity",
       "RelativePath": "lib/bootstrap/dist/css/bootstrap-grid.rtl.css",
       "AssetKind": "All",
@@ -182,13 +182,13 @@
       "Integrity": "3vUJkZSpKL/zG7x6GNvDjs0TxYUo9zMt6dAc8hp9CVo=",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.11/staticwebassets/V5/lib/bootstrap/dist/css/bootstrap-grid.rtl.css"
+      "OriginalItemSpec": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.19/staticwebassets/V5/lib/bootstrap/dist/css/bootstrap-grid.rtl.css"
     },
     {
-      "Identity": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.11/staticwebassets/V5/lib/bootstrap/dist/css/bootstrap-grid.rtl.css.map",
+      "Identity": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.19/staticwebassets/V5/lib/bootstrap/dist/css/bootstrap-grid.rtl.css.map",
       "SourceId": "Microsoft.AspNetCore.Identity.UI",
       "SourceType": "Package",
-      "ContentRoot": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.11/staticwebassets/V5/",
+      "ContentRoot": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.19/staticwebassets/V5/",
       "BasePath": "Identity",
       "RelativePath": "lib/bootstrap/dist/css/bootstrap-grid.rtl.css.map",
       "AssetKind": "All",
@@ -203,13 +203,13 @@
       "Integrity": "qvA39OMlEs53jaewqVFmE8DQQrio47bZtlTs+Wu6U8g=",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.11/staticwebassets/V5/lib/bootstrap/dist/css/bootstrap-grid.rtl.css.map"
+      "OriginalItemSpec": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.19/staticwebassets/V5/lib/bootstrap/dist/css/bootstrap-grid.rtl.css.map"
     },
     {
-      "Identity": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.11/staticwebassets/V5/lib/bootstrap/dist/css/bootstrap-grid.rtl.min.css",
+      "Identity": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.19/staticwebassets/V5/lib/bootstrap/dist/css/bootstrap-grid.rtl.min.css",
       "SourceId": "Microsoft.AspNetCore.Identity.UI",
       "SourceType": "Package",
-      "ContentRoot": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.11/staticwebassets/V5/",
+      "ContentRoot": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.19/staticwebassets/V5/",
       "BasePath": "Identity",
       "RelativePath": "lib/bootstrap/dist/css/bootstrap-grid.rtl.min.css",
       "AssetKind": "All",
@@ -224,13 +224,13 @@
       "Integrity": "O6lb2kXarGgVw4/RDD42yYPhZIwREthThQFKGmD+3j0=",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.11/staticwebassets/V5/lib/bootstrap/dist/css/bootstrap-grid.rtl.min.css"
+      "OriginalItemSpec": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.19/staticwebassets/V5/lib/bootstrap/dist/css/bootstrap-grid.rtl.min.css"
     },
     {
-      "Identity": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.11/staticwebassets/V5/lib/bootstrap/dist/css/bootstrap-grid.rtl.min.css.map",
+      "Identity": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.19/staticwebassets/V5/lib/bootstrap/dist/css/bootstrap-grid.rtl.min.css.map",
       "SourceId": "Microsoft.AspNetCore.Identity.UI",
       "SourceType": "Package",
-      "ContentRoot": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.11/staticwebassets/V5/",
+      "ContentRoot": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.19/staticwebassets/V5/",
       "BasePath": "Identity",
       "RelativePath": "lib/bootstrap/dist/css/bootstrap-grid.rtl.min.css.map",
       "AssetKind": "All",
@@ -245,13 +245,13 @@
       "Integrity": "NDSZjIiMPRIoO7/w7+jHef8retP4riQa8PMj4BVRGok=",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.11/staticwebassets/V5/lib/bootstrap/dist/css/bootstrap-grid.rtl.min.css.map"
+      "OriginalItemSpec": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.19/staticwebassets/V5/lib/bootstrap/dist/css/bootstrap-grid.rtl.min.css.map"
     },
     {
-      "Identity": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.11/staticwebassets/V5/lib/bootstrap/dist/css/bootstrap-reboot.css",
+      "Identity": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.19/staticwebassets/V5/lib/bootstrap/dist/css/bootstrap-reboot.css",
       "SourceId": "Microsoft.AspNetCore.Identity.UI",
       "SourceType": "Package",
-      "ContentRoot": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.11/staticwebassets/V5/",
+      "ContentRoot": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.19/staticwebassets/V5/",
       "BasePath": "Identity",
       "RelativePath": "lib/bootstrap/dist/css/bootstrap-reboot.css",
       "AssetKind": "All",
@@ -266,13 +266,13 @@
       "Integrity": "4zbWr0QNFhpUwGkn4WdGWXt80KnhRFv0qXkZyVnhajY=",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.11/staticwebassets/V5/lib/bootstrap/dist/css/bootstrap-reboot.css"
+      "OriginalItemSpec": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.19/staticwebassets/V5/lib/bootstrap/dist/css/bootstrap-reboot.css"
     },
     {
-      "Identity": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.11/staticwebassets/V5/lib/bootstrap/dist/css/bootstrap-reboot.css.map",
+      "Identity": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.19/staticwebassets/V5/lib/bootstrap/dist/css/bootstrap-reboot.css.map",
       "SourceId": "Microsoft.AspNetCore.Identity.UI",
       "SourceType": "Package",
-      "ContentRoot": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.11/staticwebassets/V5/",
+      "ContentRoot": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.19/staticwebassets/V5/",
       "BasePath": "Identity",
       "RelativePath": "lib/bootstrap/dist/css/bootstrap-reboot.css.map",
       "AssetKind": "All",
@@ -287,13 +287,13 @@
       "Integrity": "FZG0KxbNqITUi4QY7QvPFRS/TccntMfFWfSTdHN/pws=",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.11/staticwebassets/V5/lib/bootstrap/dist/css/bootstrap-reboot.css.map"
+      "OriginalItemSpec": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.19/staticwebassets/V5/lib/bootstrap/dist/css/bootstrap-reboot.css.map"
     },
     {
-      "Identity": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.11/staticwebassets/V5/lib/bootstrap/dist/css/bootstrap-reboot.min.css",
+      "Identity": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.19/staticwebassets/V5/lib/bootstrap/dist/css/bootstrap-reboot.min.css",
       "SourceId": "Microsoft.AspNetCore.Identity.UI",
       "SourceType": "Package",
-      "ContentRoot": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.11/staticwebassets/V5/",
+      "ContentRoot": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.19/staticwebassets/V5/",
       "BasePath": "Identity",
       "RelativePath": "lib/bootstrap/dist/css/bootstrap-reboot.min.css",
       "AssetKind": "All",
@@ -308,13 +308,13 @@
       "Integrity": "z0OApR88UEocYXTXHU7Ueycaiib9XbDUmel9Gx0gbx4=",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.11/staticwebassets/V5/lib/bootstrap/dist/css/bootstrap-reboot.min.css"
+      "OriginalItemSpec": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.19/staticwebassets/V5/lib/bootstrap/dist/css/bootstrap-reboot.min.css"
     },
     {
-      "Identity": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.11/staticwebassets/V5/lib/bootstrap/dist/css/bootstrap-reboot.min.css.map",
+      "Identity": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.19/staticwebassets/V5/lib/bootstrap/dist/css/bootstrap-reboot.min.css.map",
       "SourceId": "Microsoft.AspNetCore.Identity.UI",
       "SourceType": "Package",
-      "ContentRoot": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.11/staticwebassets/V5/",
+      "ContentRoot": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.19/staticwebassets/V5/",
       "BasePath": "Identity",
       "RelativePath": "lib/bootstrap/dist/css/bootstrap-reboot.min.css.map",
       "AssetKind": "All",
@@ -329,13 +329,13 @@
       "Integrity": "2BbRsE/+czX1ufmDPGpnEieC9u6I3m5BKNDSX1ob3lg=",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.11/staticwebassets/V5/lib/bootstrap/dist/css/bootstrap-reboot.min.css.map"
+      "OriginalItemSpec": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.19/staticwebassets/V5/lib/bootstrap/dist/css/bootstrap-reboot.min.css.map"
     },
     {
-      "Identity": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.11/staticwebassets/V5/lib/bootstrap/dist/css/bootstrap-reboot.rtl.css",
+      "Identity": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.19/staticwebassets/V5/lib/bootstrap/dist/css/bootstrap-reboot.rtl.css",
       "SourceId": "Microsoft.AspNetCore.Identity.UI",
       "SourceType": "Package",
-      "ContentRoot": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.11/staticwebassets/V5/",
+      "ContentRoot": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.19/staticwebassets/V5/",
       "BasePath": "Identity",
       "RelativePath": "lib/bootstrap/dist/css/bootstrap-reboot.rtl.css",
       "AssetKind": "All",
@@ -350,13 +350,13 @@
       "Integrity": "8NXw3kF49FkQVPMdjnGDqoXXRU0TwzsLfCGbK9U8gnk=",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.11/staticwebassets/V5/lib/bootstrap/dist/css/bootstrap-reboot.rtl.css"
+      "OriginalItemSpec": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.19/staticwebassets/V5/lib/bootstrap/dist/css/bootstrap-reboot.rtl.css"
     },
     {
-      "Identity": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.11/staticwebassets/V5/lib/bootstrap/dist/css/bootstrap-reboot.rtl.css.map",
+      "Identity": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.19/staticwebassets/V5/lib/bootstrap/dist/css/bootstrap-reboot.rtl.css.map",
       "SourceId": "Microsoft.AspNetCore.Identity.UI",
       "SourceType": "Package",
-      "ContentRoot": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.11/staticwebassets/V5/",
+      "ContentRoot": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.19/staticwebassets/V5/",
       "BasePath": "Identity",
       "RelativePath": "lib/bootstrap/dist/css/bootstrap-reboot.rtl.css.map",
       "AssetKind": "All",
@@ -371,13 +371,13 @@
       "Integrity": "/EdWHN6t5XYPplC88vixGfrBvfEii19kAssb+0YBVU8=",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.11/staticwebassets/V5/lib/bootstrap/dist/css/bootstrap-reboot.rtl.css.map"
+      "OriginalItemSpec": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.19/staticwebassets/V5/lib/bootstrap/dist/css/bootstrap-reboot.rtl.css.map"
     },
     {
-      "Identity": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.11/staticwebassets/V5/lib/bootstrap/dist/css/bootstrap-reboot.rtl.min.css",
+      "Identity": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.19/staticwebassets/V5/lib/bootstrap/dist/css/bootstrap-reboot.rtl.min.css",
       "SourceId": "Microsoft.AspNetCore.Identity.UI",
       "SourceType": "Package",
-      "ContentRoot": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.11/staticwebassets/V5/",
+      "ContentRoot": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.19/staticwebassets/V5/",
       "BasePath": "Identity",
       "RelativePath": "lib/bootstrap/dist/css/bootstrap-reboot.rtl.min.css",
       "AssetKind": "All",
@@ -392,13 +392,13 @@
       "Integrity": "a5KlgysZ4fQXw4rzIvXDHErFDPeHRSLccP7kX6HuvSQ=",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.11/staticwebassets/V5/lib/bootstrap/dist/css/bootstrap-reboot.rtl.min.css"
+      "OriginalItemSpec": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.19/staticwebassets/V5/lib/bootstrap/dist/css/bootstrap-reboot.rtl.min.css"
     },
     {
-      "Identity": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.11/staticwebassets/V5/lib/bootstrap/dist/css/bootstrap-reboot.rtl.min.css.map",
+      "Identity": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.19/staticwebassets/V5/lib/bootstrap/dist/css/bootstrap-reboot.rtl.min.css.map",
       "SourceId": "Microsoft.AspNetCore.Identity.UI",
       "SourceType": "Package",
-      "ContentRoot": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.11/staticwebassets/V5/",
+      "ContentRoot": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.19/staticwebassets/V5/",
       "BasePath": "Identity",
       "RelativePath": "lib/bootstrap/dist/css/bootstrap-reboot.rtl.min.css.map",
       "AssetKind": "All",
@@ -413,13 +413,13 @@
       "Integrity": "GMDk5pA5dFkOimkBAWeEjYZ+7lgHPS0jYln6p/WJVYs=",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.11/staticwebassets/V5/lib/bootstrap/dist/css/bootstrap-reboot.rtl.min.css.map"
+      "OriginalItemSpec": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.19/staticwebassets/V5/lib/bootstrap/dist/css/bootstrap-reboot.rtl.min.css.map"
     },
     {
-      "Identity": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.11/staticwebassets/V5/lib/bootstrap/dist/css/bootstrap-utilities.css",
+      "Identity": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.19/staticwebassets/V5/lib/bootstrap/dist/css/bootstrap-utilities.css",
       "SourceId": "Microsoft.AspNetCore.Identity.UI",
       "SourceType": "Package",
-      "ContentRoot": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.11/staticwebassets/V5/",
+      "ContentRoot": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.19/staticwebassets/V5/",
       "BasePath": "Identity",
       "RelativePath": "lib/bootstrap/dist/css/bootstrap-utilities.css",
       "AssetKind": "All",
@@ -434,13 +434,13 @@
       "Integrity": "NbFZxZLmBVNLzb/7B0WdFfb6+8jXHGX6XY190uwgbec=",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.11/staticwebassets/V5/lib/bootstrap/dist/css/bootstrap-utilities.css"
+      "OriginalItemSpec": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.19/staticwebassets/V5/lib/bootstrap/dist/css/bootstrap-utilities.css"
     },
     {
-      "Identity": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.11/staticwebassets/V5/lib/bootstrap/dist/css/bootstrap-utilities.css.map",
+      "Identity": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.19/staticwebassets/V5/lib/bootstrap/dist/css/bootstrap-utilities.css.map",
       "SourceId": "Microsoft.AspNetCore.Identity.UI",
       "SourceType": "Package",
-      "ContentRoot": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.11/staticwebassets/V5/",
+      "ContentRoot": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.19/staticwebassets/V5/",
       "BasePath": "Identity",
       "RelativePath": "lib/bootstrap/dist/css/bootstrap-utilities.css.map",
       "AssetKind": "All",
@@ -455,13 +455,13 @@
       "Integrity": "4WIqPof/vrXYO/jeJ4fDOQKUYWIwe64V3d+9/qNju20=",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.11/staticwebassets/V5/lib/bootstrap/dist/css/bootstrap-utilities.css.map"
+      "OriginalItemSpec": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.19/staticwebassets/V5/lib/bootstrap/dist/css/bootstrap-utilities.css.map"
     },
     {
-      "Identity": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.11/staticwebassets/V5/lib/bootstrap/dist/css/bootstrap-utilities.min.css",
+      "Identity": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.19/staticwebassets/V5/lib/bootstrap/dist/css/bootstrap-utilities.min.css",
       "SourceId": "Microsoft.AspNetCore.Identity.UI",
       "SourceType": "Package",
-      "ContentRoot": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.11/staticwebassets/V5/",
+      "ContentRoot": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.19/staticwebassets/V5/",
       "BasePath": "Identity",
       "RelativePath": "lib/bootstrap/dist/css/bootstrap-utilities.min.css",
       "AssetKind": "All",
@@ -476,13 +476,13 @@
       "Integrity": "5+ExmMkiaI3keYQRLhNibJ5ZXnNuWRbwrXOAZoTXMFg=",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.11/staticwebassets/V5/lib/bootstrap/dist/css/bootstrap-utilities.min.css"
+      "OriginalItemSpec": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.19/staticwebassets/V5/lib/bootstrap/dist/css/bootstrap-utilities.min.css"
     },
     {
-      "Identity": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.11/staticwebassets/V5/lib/bootstrap/dist/css/bootstrap-utilities.min.css.map",
+      "Identity": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.19/staticwebassets/V5/lib/bootstrap/dist/css/bootstrap-utilities.min.css.map",
       "SourceId": "Microsoft.AspNetCore.Identity.UI",
       "SourceType": "Package",
-      "ContentRoot": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.11/staticwebassets/V5/",
+      "ContentRoot": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.19/staticwebassets/V5/",
       "BasePath": "Identity",
       "RelativePath": "lib/bootstrap/dist/css/bootstrap-utilities.min.css.map",
       "AssetKind": "All",
@@ -497,13 +497,13 @@
       "Integrity": "p1dop4slefZhL4zG2pa6+2HUrOY1UUArGJXmet8Md9c=",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.11/staticwebassets/V5/lib/bootstrap/dist/css/bootstrap-utilities.min.css.map"
+      "OriginalItemSpec": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.19/staticwebassets/V5/lib/bootstrap/dist/css/bootstrap-utilities.min.css.map"
     },
     {
-      "Identity": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.11/staticwebassets/V5/lib/bootstrap/dist/css/bootstrap-utilities.rtl.css",
+      "Identity": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.19/staticwebassets/V5/lib/bootstrap/dist/css/bootstrap-utilities.rtl.css",
       "SourceId": "Microsoft.AspNetCore.Identity.UI",
       "SourceType": "Package",
-      "ContentRoot": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.11/staticwebassets/V5/",
+      "ContentRoot": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.19/staticwebassets/V5/",
       "BasePath": "Identity",
       "RelativePath": "lib/bootstrap/dist/css/bootstrap-utilities.rtl.css",
       "AssetKind": "All",
@@ -518,13 +518,13 @@
       "Integrity": "peAGH8Gu/ZL9VnbUGSMN69Ji5MxwbvOb53gDXU2cPaQ=",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.11/staticwebassets/V5/lib/bootstrap/dist/css/bootstrap-utilities.rtl.css"
+      "OriginalItemSpec": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.19/staticwebassets/V5/lib/bootstrap/dist/css/bootstrap-utilities.rtl.css"
     },
     {
-      "Identity": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.11/staticwebassets/V5/lib/bootstrap/dist/css/bootstrap-utilities.rtl.css.map",
+      "Identity": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.19/staticwebassets/V5/lib/bootstrap/dist/css/bootstrap-utilities.rtl.css.map",
       "SourceId": "Microsoft.AspNetCore.Identity.UI",
       "SourceType": "Package",
-      "ContentRoot": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.11/staticwebassets/V5/",
+      "ContentRoot": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.19/staticwebassets/V5/",
       "BasePath": "Identity",
       "RelativePath": "lib/bootstrap/dist/css/bootstrap-utilities.rtl.css.map",
       "AssetKind": "All",
@@ -539,13 +539,13 @@
       "Integrity": "puDgKwvlFAord9R8G8of9P2CVYIJUFSoIbjDLEsKEH0=",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.11/staticwebassets/V5/lib/bootstrap/dist/css/bootstrap-utilities.rtl.css.map"
+      "OriginalItemSpec": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.19/staticwebassets/V5/lib/bootstrap/dist/css/bootstrap-utilities.rtl.css.map"
     },
     {
-      "Identity": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.11/staticwebassets/V5/lib/bootstrap/dist/css/bootstrap-utilities.rtl.min.css",
+      "Identity": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.19/staticwebassets/V5/lib/bootstrap/dist/css/bootstrap-utilities.rtl.min.css",
       "SourceId": "Microsoft.AspNetCore.Identity.UI",
       "SourceType": "Package",
-      "ContentRoot": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.11/staticwebassets/V5/",
+      "ContentRoot": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.19/staticwebassets/V5/",
       "BasePath": "Identity",
       "RelativePath": "lib/bootstrap/dist/css/bootstrap-utilities.rtl.min.css",
       "AssetKind": "All",
@@ -560,13 +560,13 @@
       "Integrity": "Wi5ZuFSHLfx6dlEgjvW3BY9TC/1NqdBjj+XFifSSqN4=",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.11/staticwebassets/V5/lib/bootstrap/dist/css/bootstrap-utilities.rtl.min.css"
+      "OriginalItemSpec": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.19/staticwebassets/V5/lib/bootstrap/dist/css/bootstrap-utilities.rtl.min.css"
     },
     {
-      "Identity": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.11/staticwebassets/V5/lib/bootstrap/dist/css/bootstrap-utilities.rtl.min.css.map",
+      "Identity": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.19/staticwebassets/V5/lib/bootstrap/dist/css/bootstrap-utilities.rtl.min.css.map",
       "SourceId": "Microsoft.AspNetCore.Identity.UI",
       "SourceType": "Package",
-      "ContentRoot": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.11/staticwebassets/V5/",
+      "ContentRoot": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.19/staticwebassets/V5/",
       "BasePath": "Identity",
       "RelativePath": "lib/bootstrap/dist/css/bootstrap-utilities.rtl.min.css.map",
       "AssetKind": "All",
@@ -581,13 +581,13 @@
       "Integrity": "02ka4ymoE5yEecLUncLG3/SouTQMnTJOktX+96Pt/88=",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.11/staticwebassets/V5/lib/bootstrap/dist/css/bootstrap-utilities.rtl.min.css.map"
+      "OriginalItemSpec": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.19/staticwebassets/V5/lib/bootstrap/dist/css/bootstrap-utilities.rtl.min.css.map"
     },
     {
-      "Identity": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.11/staticwebassets/V5/lib/bootstrap/dist/css/bootstrap.css",
+      "Identity": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.19/staticwebassets/V5/lib/bootstrap/dist/css/bootstrap.css",
       "SourceId": "Microsoft.AspNetCore.Identity.UI",
       "SourceType": "Package",
-      "ContentRoot": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.11/staticwebassets/V5/",
+      "ContentRoot": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.19/staticwebassets/V5/",
       "BasePath": "Identity",
       "RelativePath": "lib/bootstrap/dist/css/bootstrap.css",
       "AssetKind": "All",
@@ -602,13 +602,13 @@
       "Integrity": "xlexqj9/k3uobVwGfciZcj/eDdooaNgcf4OFLtLUygM=",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.11/staticwebassets/V5/lib/bootstrap/dist/css/bootstrap.css"
+      "OriginalItemSpec": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.19/staticwebassets/V5/lib/bootstrap/dist/css/bootstrap.css"
     },
     {
-      "Identity": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.11/staticwebassets/V5/lib/bootstrap/dist/css/bootstrap.css.map",
+      "Identity": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.19/staticwebassets/V5/lib/bootstrap/dist/css/bootstrap.css.map",
       "SourceId": "Microsoft.AspNetCore.Identity.UI",
       "SourceType": "Package",
-      "ContentRoot": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.11/staticwebassets/V5/",
+      "ContentRoot": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.19/staticwebassets/V5/",
       "BasePath": "Identity",
       "RelativePath": "lib/bootstrap/dist/css/bootstrap.css.map",
       "AssetKind": "All",
@@ -623,13 +623,13 @@
       "Integrity": "DRvWr0gangj5/5Q3DRn6ttzpcWDzl3OpHoAwAzNDR5Q=",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.11/staticwebassets/V5/lib/bootstrap/dist/css/bootstrap.css.map"
+      "OriginalItemSpec": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.19/staticwebassets/V5/lib/bootstrap/dist/css/bootstrap.css.map"
     },
     {
-      "Identity": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.11/staticwebassets/V5/lib/bootstrap/dist/css/bootstrap.min.css",
+      "Identity": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.19/staticwebassets/V5/lib/bootstrap/dist/css/bootstrap.min.css",
       "SourceId": "Microsoft.AspNetCore.Identity.UI",
       "SourceType": "Package",
-      "ContentRoot": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.11/staticwebassets/V5/",
+      "ContentRoot": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.19/staticwebassets/V5/",
       "BasePath": "Identity",
       "RelativePath": "lib/bootstrap/dist/css/bootstrap.min.css",
       "AssetKind": "All",
@@ -644,13 +644,13 @@
       "Integrity": "z8OR40MowJ8GgK6P89Y+hiJK5+cclzFHzLhFQLL92bg=",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.11/staticwebassets/V5/lib/bootstrap/dist/css/bootstrap.min.css"
+      "OriginalItemSpec": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.19/staticwebassets/V5/lib/bootstrap/dist/css/bootstrap.min.css"
     },
     {
-      "Identity": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.11/staticwebassets/V5/lib/bootstrap/dist/css/bootstrap.min.css.map",
+      "Identity": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.19/staticwebassets/V5/lib/bootstrap/dist/css/bootstrap.min.css.map",
       "SourceId": "Microsoft.AspNetCore.Identity.UI",
       "SourceType": "Package",
-      "ContentRoot": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.11/staticwebassets/V5/",
+      "ContentRoot": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.19/staticwebassets/V5/",
       "BasePath": "Identity",
       "RelativePath": "lib/bootstrap/dist/css/bootstrap.min.css.map",
       "AssetKind": "All",
@@ -665,13 +665,13 @@
       "Integrity": "gBwg2tmA0Ci2u54gMF1jNCVku6vznarkLS6D76htNNQ=",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.11/staticwebassets/V5/lib/bootstrap/dist/css/bootstrap.min.css.map"
+      "OriginalItemSpec": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.19/staticwebassets/V5/lib/bootstrap/dist/css/bootstrap.min.css.map"
     },
     {
-      "Identity": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.11/staticwebassets/V5/lib/bootstrap/dist/css/bootstrap.rtl.css",
+      "Identity": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.19/staticwebassets/V5/lib/bootstrap/dist/css/bootstrap.rtl.css",
       "SourceId": "Microsoft.AspNetCore.Identity.UI",
       "SourceType": "Package",
-      "ContentRoot": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.11/staticwebassets/V5/",
+      "ContentRoot": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.19/staticwebassets/V5/",
       "BasePath": "Identity",
       "RelativePath": "lib/bootstrap/dist/css/bootstrap.rtl.css",
       "AssetKind": "All",
@@ -686,13 +686,13 @@
       "Integrity": "SZ2mKaD4A+b+HIvttwl+TvLFnVy8o8/X40j+EKVwyvY=",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.11/staticwebassets/V5/lib/bootstrap/dist/css/bootstrap.rtl.css"
+      "OriginalItemSpec": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.19/staticwebassets/V5/lib/bootstrap/dist/css/bootstrap.rtl.css"
     },
     {
-      "Identity": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.11/staticwebassets/V5/lib/bootstrap/dist/css/bootstrap.rtl.css.map",
+      "Identity": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.19/staticwebassets/V5/lib/bootstrap/dist/css/bootstrap.rtl.css.map",
       "SourceId": "Microsoft.AspNetCore.Identity.UI",
       "SourceType": "Package",
-      "ContentRoot": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.11/staticwebassets/V5/",
+      "ContentRoot": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.19/staticwebassets/V5/",
       "BasePath": "Identity",
       "RelativePath": "lib/bootstrap/dist/css/bootstrap.rtl.css.map",
       "AssetKind": "All",
@@ -707,13 +707,13 @@
       "Integrity": "VFvmi/ZSwQFmjS6Pry9B8zXeZ/GA168TXLyykDhNMZE=",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.11/staticwebassets/V5/lib/bootstrap/dist/css/bootstrap.rtl.css.map"
+      "OriginalItemSpec": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.19/staticwebassets/V5/lib/bootstrap/dist/css/bootstrap.rtl.css.map"
     },
     {
-      "Identity": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.11/staticwebassets/V5/lib/bootstrap/dist/css/bootstrap.rtl.min.css",
+      "Identity": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.19/staticwebassets/V5/lib/bootstrap/dist/css/bootstrap.rtl.min.css",
       "SourceId": "Microsoft.AspNetCore.Identity.UI",
       "SourceType": "Package",
-      "ContentRoot": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.11/staticwebassets/V5/",
+      "ContentRoot": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.19/staticwebassets/V5/",
       "BasePath": "Identity",
       "RelativePath": "lib/bootstrap/dist/css/bootstrap.rtl.min.css",
       "AssetKind": "All",
@@ -728,13 +728,13 @@
       "Integrity": "22wR6QTidoeiRZXp6zkRQyMSUb/FB+Av11jqmZJF6uU=",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.11/staticwebassets/V5/lib/bootstrap/dist/css/bootstrap.rtl.min.css"
+      "OriginalItemSpec": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.19/staticwebassets/V5/lib/bootstrap/dist/css/bootstrap.rtl.min.css"
     },
     {
-      "Identity": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.11/staticwebassets/V5/lib/bootstrap/dist/css/bootstrap.rtl.min.css.map",
+      "Identity": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.19/staticwebassets/V5/lib/bootstrap/dist/css/bootstrap.rtl.min.css.map",
       "SourceId": "Microsoft.AspNetCore.Identity.UI",
       "SourceType": "Package",
-      "ContentRoot": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.11/staticwebassets/V5/",
+      "ContentRoot": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.19/staticwebassets/V5/",
       "BasePath": "Identity",
       "RelativePath": "lib/bootstrap/dist/css/bootstrap.rtl.min.css.map",
       "AssetKind": "All",
@@ -749,13 +749,13 @@
       "Integrity": "j7uqK5VoTT4rUHMr911QEU5Sa94lR3uh9E28XBMlzrM=",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.11/staticwebassets/V5/lib/bootstrap/dist/css/bootstrap.rtl.min.css.map"
+      "OriginalItemSpec": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.19/staticwebassets/V5/lib/bootstrap/dist/css/bootstrap.rtl.min.css.map"
     },
     {
-      "Identity": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.11/staticwebassets/V5/lib/bootstrap/dist/js/bootstrap.bundle.js",
+      "Identity": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.19/staticwebassets/V5/lib/bootstrap/dist/js/bootstrap.bundle.js",
       "SourceId": "Microsoft.AspNetCore.Identity.UI",
       "SourceType": "Package",
-      "ContentRoot": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.11/staticwebassets/V5/",
+      "ContentRoot": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.19/staticwebassets/V5/",
       "BasePath": "Identity",
       "RelativePath": "lib/bootstrap/dist/js/bootstrap.bundle.js",
       "AssetKind": "All",
@@ -770,13 +770,13 @@
       "Integrity": "vQTf4d3WJi9vmWQNA4kJnjoedgEhMFXFDEMXqtHtgzk=",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.11/staticwebassets/V5/lib/bootstrap/dist/js/bootstrap.bundle.js"
+      "OriginalItemSpec": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.19/staticwebassets/V5/lib/bootstrap/dist/js/bootstrap.bundle.js"
     },
     {
-      "Identity": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.11/staticwebassets/V5/lib/bootstrap/dist/js/bootstrap.bundle.js.map",
+      "Identity": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.19/staticwebassets/V5/lib/bootstrap/dist/js/bootstrap.bundle.js.map",
       "SourceId": "Microsoft.AspNetCore.Identity.UI",
       "SourceType": "Package",
-      "ContentRoot": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.11/staticwebassets/V5/",
+      "ContentRoot": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.19/staticwebassets/V5/",
       "BasePath": "Identity",
       "RelativePath": "lib/bootstrap/dist/js/bootstrap.bundle.js.map",
       "AssetKind": "All",
@@ -791,13 +791,13 @@
       "Integrity": "gO4uhxfGuK0ONjRlHuwfghGfEXT5azm1oHWnTEFGTfk=",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.11/staticwebassets/V5/lib/bootstrap/dist/js/bootstrap.bundle.js.map"
+      "OriginalItemSpec": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.19/staticwebassets/V5/lib/bootstrap/dist/js/bootstrap.bundle.js.map"
     },
     {
-      "Identity": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.11/staticwebassets/V5/lib/bootstrap/dist/js/bootstrap.bundle.min.js",
+      "Identity": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.19/staticwebassets/V5/lib/bootstrap/dist/js/bootstrap.bundle.min.js",
       "SourceId": "Microsoft.AspNetCore.Identity.UI",
       "SourceType": "Package",
-      "ContentRoot": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.11/staticwebassets/V5/",
+      "ContentRoot": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.19/staticwebassets/V5/",
       "BasePath": "Identity",
       "RelativePath": "lib/bootstrap/dist/js/bootstrap.bundle.min.js",
       "AssetKind": "All",
@@ -812,13 +812,13 @@
       "Integrity": "KuvCVS19rfTjoLgMyDDCdOkRRlhNrY4psEM4uezts2M=",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.11/staticwebassets/V5/lib/bootstrap/dist/js/bootstrap.bundle.min.js"
+      "OriginalItemSpec": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.19/staticwebassets/V5/lib/bootstrap/dist/js/bootstrap.bundle.min.js"
     },
     {
-      "Identity": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.11/staticwebassets/V5/lib/bootstrap/dist/js/bootstrap.bundle.min.js.map",
+      "Identity": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.19/staticwebassets/V5/lib/bootstrap/dist/js/bootstrap.bundle.min.js.map",
       "SourceId": "Microsoft.AspNetCore.Identity.UI",
       "SourceType": "Package",
-      "ContentRoot": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.11/staticwebassets/V5/",
+      "ContentRoot": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.19/staticwebassets/V5/",
       "BasePath": "Identity",
       "RelativePath": "lib/bootstrap/dist/js/bootstrap.bundle.min.js.map",
       "AssetKind": "All",
@@ -833,13 +833,13 @@
       "Integrity": "xIBBxDPvWhk8/JdaFEZoejadfaKFUfZFwRS1D4Jkuro=",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.11/staticwebassets/V5/lib/bootstrap/dist/js/bootstrap.bundle.min.js.map"
+      "OriginalItemSpec": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.19/staticwebassets/V5/lib/bootstrap/dist/js/bootstrap.bundle.min.js.map"
     },
     {
-      "Identity": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.11/staticwebassets/V5/lib/bootstrap/dist/js/bootstrap.esm.js",
+      "Identity": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.19/staticwebassets/V5/lib/bootstrap/dist/js/bootstrap.esm.js",
       "SourceId": "Microsoft.AspNetCore.Identity.UI",
       "SourceType": "Package",
-      "ContentRoot": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.11/staticwebassets/V5/",
+      "ContentRoot": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.19/staticwebassets/V5/",
       "BasePath": "Identity",
       "RelativePath": "lib/bootstrap/dist/js/bootstrap.esm.js",
       "AssetKind": "All",
@@ -854,13 +854,13 @@
       "Integrity": "EuDXUJYKnfZuO8dSLN0f5iVbVasz36AROuAU3NJ3JBo=",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.11/staticwebassets/V5/lib/bootstrap/dist/js/bootstrap.esm.js"
+      "OriginalItemSpec": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.19/staticwebassets/V5/lib/bootstrap/dist/js/bootstrap.esm.js"
     },
     {
-      "Identity": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.11/staticwebassets/V5/lib/bootstrap/dist/js/bootstrap.esm.js.map",
+      "Identity": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.19/staticwebassets/V5/lib/bootstrap/dist/js/bootstrap.esm.js.map",
       "SourceId": "Microsoft.AspNetCore.Identity.UI",
       "SourceType": "Package",
-      "ContentRoot": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.11/staticwebassets/V5/",
+      "ContentRoot": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.19/staticwebassets/V5/",
       "BasePath": "Identity",
       "RelativePath": "lib/bootstrap/dist/js/bootstrap.esm.js.map",
       "AssetKind": "All",
@@ -875,13 +875,13 @@
       "Integrity": "CllC/sbLvyLE9cQljmFRlITfqdZRnBv2ysX5LJtl/dg=",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.11/staticwebassets/V5/lib/bootstrap/dist/js/bootstrap.esm.js.map"
+      "OriginalItemSpec": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.19/staticwebassets/V5/lib/bootstrap/dist/js/bootstrap.esm.js.map"
     },
     {
-      "Identity": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.11/staticwebassets/V5/lib/bootstrap/dist/js/bootstrap.esm.min.js",
+      "Identity": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.19/staticwebassets/V5/lib/bootstrap/dist/js/bootstrap.esm.min.js",
       "SourceId": "Microsoft.AspNetCore.Identity.UI",
       "SourceType": "Package",
-      "ContentRoot": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.11/staticwebassets/V5/",
+      "ContentRoot": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.19/staticwebassets/V5/",
       "BasePath": "Identity",
       "RelativePath": "lib/bootstrap/dist/js/bootstrap.esm.min.js",
       "AssetKind": "All",
@@ -896,13 +896,13 @@
       "Integrity": "Kj4irQWPwfSb5NFeos/h0IroI5/nIg0HtAjQ+w4v6TE=",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.11/staticwebassets/V5/lib/bootstrap/dist/js/bootstrap.esm.min.js"
+      "OriginalItemSpec": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.19/staticwebassets/V5/lib/bootstrap/dist/js/bootstrap.esm.min.js"
     },
     {
-      "Identity": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.11/staticwebassets/V5/lib/bootstrap/dist/js/bootstrap.esm.min.js.map",
+      "Identity": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.19/staticwebassets/V5/lib/bootstrap/dist/js/bootstrap.esm.min.js.map",
       "SourceId": "Microsoft.AspNetCore.Identity.UI",
       "SourceType": "Package",
-      "ContentRoot": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.11/staticwebassets/V5/",
+      "ContentRoot": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.19/staticwebassets/V5/",
       "BasePath": "Identity",
       "RelativePath": "lib/bootstrap/dist/js/bootstrap.esm.min.js.map",
       "AssetKind": "All",
@@ -917,13 +917,13 @@
       "Integrity": "sPqzWcSS9aRa2gpWTVNQzemajn8hrFjgXPj3j9QItQo=",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.11/staticwebassets/V5/lib/bootstrap/dist/js/bootstrap.esm.min.js.map"
+      "OriginalItemSpec": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.19/staticwebassets/V5/lib/bootstrap/dist/js/bootstrap.esm.min.js.map"
     },
     {
-      "Identity": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.11/staticwebassets/V5/lib/bootstrap/dist/js/bootstrap.js",
+      "Identity": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.19/staticwebassets/V5/lib/bootstrap/dist/js/bootstrap.js",
       "SourceId": "Microsoft.AspNetCore.Identity.UI",
       "SourceType": "Package",
-      "ContentRoot": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.11/staticwebassets/V5/",
+      "ContentRoot": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.19/staticwebassets/V5/",
       "BasePath": "Identity",
       "RelativePath": "lib/bootstrap/dist/js/bootstrap.js",
       "AssetKind": "All",
@@ -938,13 +938,13 @@
       "Integrity": "6IStRQerBchYSw6J2GWTOWGOnDRrWXmaG0r6nCwN5s4=",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.11/staticwebassets/V5/lib/bootstrap/dist/js/bootstrap.js"
+      "OriginalItemSpec": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.19/staticwebassets/V5/lib/bootstrap/dist/js/bootstrap.js"
     },
     {
-      "Identity": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.11/staticwebassets/V5/lib/bootstrap/dist/js/bootstrap.js.map",
+      "Identity": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.19/staticwebassets/V5/lib/bootstrap/dist/js/bootstrap.js.map",
       "SourceId": "Microsoft.AspNetCore.Identity.UI",
       "SourceType": "Package",
-      "ContentRoot": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.11/staticwebassets/V5/",
+      "ContentRoot": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.19/staticwebassets/V5/",
       "BasePath": "Identity",
       "RelativePath": "lib/bootstrap/dist/js/bootstrap.js.map",
       "AssetKind": "All",
@@ -959,13 +959,13 @@
       "Integrity": "Qkl5mZUZ64aYBaORRMP9jfD1kz8J6FwiV2M86JDJkdQ=",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.11/staticwebassets/V5/lib/bootstrap/dist/js/bootstrap.js.map"
+      "OriginalItemSpec": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.19/staticwebassets/V5/lib/bootstrap/dist/js/bootstrap.js.map"
     },
     {
-      "Identity": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.11/staticwebassets/V5/lib/bootstrap/dist/js/bootstrap.min.js",
+      "Identity": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.19/staticwebassets/V5/lib/bootstrap/dist/js/bootstrap.min.js",
       "SourceId": "Microsoft.AspNetCore.Identity.UI",
       "SourceType": "Package",
-      "ContentRoot": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.11/staticwebassets/V5/",
+      "ContentRoot": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.19/staticwebassets/V5/",
       "BasePath": "Identity",
       "RelativePath": "lib/bootstrap/dist/js/bootstrap.min.js",
       "AssetKind": "All",
@@ -980,13 +980,13 @@
       "Integrity": "c4Ll6eSIg6Eothk8pCWAF8aE923EvtU11pqjBy+NjNM=",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.11/staticwebassets/V5/lib/bootstrap/dist/js/bootstrap.min.js"
+      "OriginalItemSpec": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.19/staticwebassets/V5/lib/bootstrap/dist/js/bootstrap.min.js"
     },
     {
-      "Identity": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.11/staticwebassets/V5/lib/bootstrap/dist/js/bootstrap.min.js.map",
+      "Identity": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.19/staticwebassets/V5/lib/bootstrap/dist/js/bootstrap.min.js.map",
       "SourceId": "Microsoft.AspNetCore.Identity.UI",
       "SourceType": "Package",
-      "ContentRoot": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.11/staticwebassets/V5/",
+      "ContentRoot": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.19/staticwebassets/V5/",
       "BasePath": "Identity",
       "RelativePath": "lib/bootstrap/dist/js/bootstrap.min.js.map",
       "AssetKind": "All",
@@ -1001,13 +1001,13 @@
       "Integrity": "ui/FQI+y0IUsY8Pbi80b8s3GeEL+PsvdaLTONobpn88=",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.11/staticwebassets/V5/lib/bootstrap/dist/js/bootstrap.min.js.map"
+      "OriginalItemSpec": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.19/staticwebassets/V5/lib/bootstrap/dist/js/bootstrap.min.js.map"
     },
     {
-      "Identity": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.11/staticwebassets/V5/lib/bootstrap/LICENSE",
+      "Identity": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.19/staticwebassets/V5/lib/bootstrap/LICENSE",
       "SourceId": "Microsoft.AspNetCore.Identity.UI",
       "SourceType": "Package",
-      "ContentRoot": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.11/staticwebassets/V5/",
+      "ContentRoot": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.19/staticwebassets/V5/",
       "BasePath": "Identity",
       "RelativePath": "lib/bootstrap/LICENSE",
       "AssetKind": "All",
@@ -1022,13 +1022,13 @@
       "Integrity": "ZH6pA6BSx6fuHZvdaKph1DwUJ+VSYilIiEQu8ilnvqk=",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.11/staticwebassets/V5/lib/bootstrap/LICENSE"
+      "OriginalItemSpec": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.19/staticwebassets/V5/lib/bootstrap/LICENSE"
     },
     {
-      "Identity": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.11/staticwebassets/V5/lib/jquery-validation-unobtrusive/jquery.validate.unobtrusive.js",
+      "Identity": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.19/staticwebassets/V5/lib/jquery-validation-unobtrusive/jquery.validate.unobtrusive.js",
       "SourceId": "Microsoft.AspNetCore.Identity.UI",
       "SourceType": "Package",
-      "ContentRoot": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.11/staticwebassets/V5/",
+      "ContentRoot": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.19/staticwebassets/V5/",
       "BasePath": "Identity",
       "RelativePath": "lib/jquery-validation-unobtrusive/jquery.validate.unobtrusive.js",
       "AssetKind": "All",
@@ -1043,13 +1043,13 @@
       "Integrity": "wJQaJ0XynBE2fq6CexXXhxKu7fstVmQc7V2MHNTo+WQ=",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.11/staticwebassets/V5/lib/jquery-validation-unobtrusive/jquery.validate.unobtrusive.js"
+      "OriginalItemSpec": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.19/staticwebassets/V5/lib/jquery-validation-unobtrusive/jquery.validate.unobtrusive.js"
     },
     {
-      "Identity": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.11/staticwebassets/V5/lib/jquery-validation-unobtrusive/jquery.validate.unobtrusive.min.js",
+      "Identity": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.19/staticwebassets/V5/lib/jquery-validation-unobtrusive/jquery.validate.unobtrusive.min.js",
       "SourceId": "Microsoft.AspNetCore.Identity.UI",
       "SourceType": "Package",
-      "ContentRoot": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.11/staticwebassets/V5/",
+      "ContentRoot": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.19/staticwebassets/V5/",
       "BasePath": "Identity",
       "RelativePath": "lib/jquery-validation-unobtrusive/jquery.validate.unobtrusive.min.js",
       "AssetKind": "All",
@@ -1064,13 +1064,13 @@
       "Integrity": "YJa7W8EiQdQpkk93iGEjjnLSUWRpRJbSfzfURh1kxz4=",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.11/staticwebassets/V5/lib/jquery-validation-unobtrusive/jquery.validate.unobtrusive.min.js"
+      "OriginalItemSpec": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.19/staticwebassets/V5/lib/jquery-validation-unobtrusive/jquery.validate.unobtrusive.min.js"
     },
     {
-      "Identity": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.11/staticwebassets/V5/lib/jquery-validation-unobtrusive/LICENSE.txt",
+      "Identity": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.19/staticwebassets/V5/lib/jquery-validation-unobtrusive/LICENSE.txt",
       "SourceId": "Microsoft.AspNetCore.Identity.UI",
       "SourceType": "Package",
-      "ContentRoot": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.11/staticwebassets/V5/",
+      "ContentRoot": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.19/staticwebassets/V5/",
       "BasePath": "Identity",
       "RelativePath": "lib/jquery-validation-unobtrusive/LICENSE.txt",
       "AssetKind": "All",
@@ -1085,13 +1085,13 @@
       "Integrity": "16aFlqtpsG9RyieKZUUUjkJpqTgcJtWXwT312I4Iz1s=",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.11/staticwebassets/V5/lib/jquery-validation-unobtrusive/LICENSE.txt"
+      "OriginalItemSpec": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.19/staticwebassets/V5/lib/jquery-validation-unobtrusive/LICENSE.txt"
     },
     {
-      "Identity": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.11/staticwebassets/V5/lib/jquery-validation/dist/additional-methods.js",
+      "Identity": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.19/staticwebassets/V5/lib/jquery-validation/dist/additional-methods.js",
       "SourceId": "Microsoft.AspNetCore.Identity.UI",
       "SourceType": "Package",
-      "ContentRoot": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.11/staticwebassets/V5/",
+      "ContentRoot": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.19/staticwebassets/V5/",
       "BasePath": "Identity",
       "RelativePath": "lib/jquery-validation/dist/additional-methods.js",
       "AssetKind": "All",
@@ -1106,13 +1106,13 @@
       "Integrity": "4jrcLBsi0Ugm8iLKdqDsAyaCDjkscYZdoGuNH/zqs4E=",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.11/staticwebassets/V5/lib/jquery-validation/dist/additional-methods.js"
+      "OriginalItemSpec": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.19/staticwebassets/V5/lib/jquery-validation/dist/additional-methods.js"
     },
     {
-      "Identity": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.11/staticwebassets/V5/lib/jquery-validation/dist/additional-methods.min.js",
+      "Identity": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.19/staticwebassets/V5/lib/jquery-validation/dist/additional-methods.min.js",
       "SourceId": "Microsoft.AspNetCore.Identity.UI",
       "SourceType": "Package",
-      "ContentRoot": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.11/staticwebassets/V5/",
+      "ContentRoot": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.19/staticwebassets/V5/",
       "BasePath": "Identity",
       "RelativePath": "lib/jquery-validation/dist/additional-methods.min.js",
       "AssetKind": "All",
@@ -1127,13 +1127,13 @@
       "Integrity": "N11IyJpHTgDcSCb3AfX4VrBnpGQeem1NoNzzgcXVyCc=",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.11/staticwebassets/V5/lib/jquery-validation/dist/additional-methods.min.js"
+      "OriginalItemSpec": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.19/staticwebassets/V5/lib/jquery-validation/dist/additional-methods.min.js"
     },
     {
-      "Identity": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.11/staticwebassets/V5/lib/jquery-validation/dist/jquery.validate.js",
+      "Identity": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.19/staticwebassets/V5/lib/jquery-validation/dist/jquery.validate.js",
       "SourceId": "Microsoft.AspNetCore.Identity.UI",
       "SourceType": "Package",
-      "ContentRoot": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.11/staticwebassets/V5/",
+      "ContentRoot": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.19/staticwebassets/V5/",
       "BasePath": "Identity",
       "RelativePath": "lib/jquery-validation/dist/jquery.validate.js",
       "AssetKind": "All",
@@ -1148,13 +1148,13 @@
       "Integrity": "m0l81WDPiG7CcG7CDsTuZzvcGvyFmrQY5DLIxx3aRGw=",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.11/staticwebassets/V5/lib/jquery-validation/dist/jquery.validate.js"
+      "OriginalItemSpec": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.19/staticwebassets/V5/lib/jquery-validation/dist/jquery.validate.js"
     },
     {
-      "Identity": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.11/staticwebassets/V5/lib/jquery-validation/dist/jquery.validate.min.js",
+      "Identity": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.19/staticwebassets/V5/lib/jquery-validation/dist/jquery.validate.min.js",
       "SourceId": "Microsoft.AspNetCore.Identity.UI",
       "SourceType": "Package",
-      "ContentRoot": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.11/staticwebassets/V5/",
+      "ContentRoot": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.19/staticwebassets/V5/",
       "BasePath": "Identity",
       "RelativePath": "lib/jquery-validation/dist/jquery.validate.min.js",
       "AssetKind": "All",
@@ -1169,13 +1169,13 @@
       "Integrity": "JwUksNJ6/R07ZiLRoXbGeNrtlFZMFDKX4hemPiHOmCA=",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.11/staticwebassets/V5/lib/jquery-validation/dist/jquery.validate.min.js"
+      "OriginalItemSpec": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.19/staticwebassets/V5/lib/jquery-validation/dist/jquery.validate.min.js"
     },
     {
-      "Identity": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.11/staticwebassets/V5/lib/jquery-validation/LICENSE.md",
+      "Identity": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.19/staticwebassets/V5/lib/jquery-validation/LICENSE.md",
       "SourceId": "Microsoft.AspNetCore.Identity.UI",
       "SourceType": "Package",
-      "ContentRoot": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.11/staticwebassets/V5/",
+      "ContentRoot": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.19/staticwebassets/V5/",
       "BasePath": "Identity",
       "RelativePath": "lib/jquery-validation/LICENSE.md",
       "AssetKind": "All",
@@ -1190,13 +1190,13 @@
       "Integrity": "geHEkw/WGPdaHQMRq5HuNY9snliNzU/y2OW8ycnhGXw=",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.11/staticwebassets/V5/lib/jquery-validation/LICENSE.md"
+      "OriginalItemSpec": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.19/staticwebassets/V5/lib/jquery-validation/LICENSE.md"
     },
     {
-      "Identity": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.11/staticwebassets/V5/lib/jquery/dist/jquery.js",
+      "Identity": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.19/staticwebassets/V5/lib/jquery/dist/jquery.js",
       "SourceId": "Microsoft.AspNetCore.Identity.UI",
       "SourceType": "Package",
-      "ContentRoot": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.11/staticwebassets/V5/",
+      "ContentRoot": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.19/staticwebassets/V5/",
       "BasePath": "Identity",
       "RelativePath": "lib/jquery/dist/jquery.js",
       "AssetKind": "All",
@@ -1211,13 +1211,13 @@
       "Integrity": "H+K7U5CnXl1h5ywQfKtSj8PCmoN9aaq30gDh27Xc0jk=",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.11/staticwebassets/V5/lib/jquery/dist/jquery.js"
+      "OriginalItemSpec": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.19/staticwebassets/V5/lib/jquery/dist/jquery.js"
     },
     {
-      "Identity": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.11/staticwebassets/V5/lib/jquery/dist/jquery.min.js",
+      "Identity": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.19/staticwebassets/V5/lib/jquery/dist/jquery.min.js",
       "SourceId": "Microsoft.AspNetCore.Identity.UI",
       "SourceType": "Package",
-      "ContentRoot": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.11/staticwebassets/V5/",
+      "ContentRoot": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.19/staticwebassets/V5/",
       "BasePath": "Identity",
       "RelativePath": "lib/jquery/dist/jquery.min.js",
       "AssetKind": "All",
@@ -1232,13 +1232,13 @@
       "Integrity": "/xUj+3OJU5yExlq6GSYGSHk7tPXikynS7ogEvDej/m4=",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.11/staticwebassets/V5/lib/jquery/dist/jquery.min.js"
+      "OriginalItemSpec": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.19/staticwebassets/V5/lib/jquery/dist/jquery.min.js"
     },
     {
-      "Identity": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.11/staticwebassets/V5/lib/jquery/dist/jquery.min.map",
+      "Identity": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.19/staticwebassets/V5/lib/jquery/dist/jquery.min.map",
       "SourceId": "Microsoft.AspNetCore.Identity.UI",
       "SourceType": "Package",
-      "ContentRoot": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.11/staticwebassets/V5/",
+      "ContentRoot": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.19/staticwebassets/V5/",
       "BasePath": "Identity",
       "RelativePath": "lib/jquery/dist/jquery.min.map",
       "AssetKind": "All",
@@ -1253,13 +1253,13 @@
       "Integrity": "OZVI+w57FGwS9boYCZpH1ZSpcP7pYhLu4KtIUvPlZ4I=",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.11/staticwebassets/V5/lib/jquery/dist/jquery.min.map"
+      "OriginalItemSpec": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.19/staticwebassets/V5/lib/jquery/dist/jquery.min.map"
     },
     {
-      "Identity": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.11/staticwebassets/V5/lib/jquery/LICENSE.txt",
+      "Identity": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.19/staticwebassets/V5/lib/jquery/LICENSE.txt",
       "SourceId": "Microsoft.AspNetCore.Identity.UI",
       "SourceType": "Package",
-      "ContentRoot": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.11/staticwebassets/V5/",
+      "ContentRoot": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.19/staticwebassets/V5/",
       "BasePath": "Identity",
       "RelativePath": "lib/jquery/LICENSE.txt",
       "AssetKind": "All",
@@ -1274,7 +1274,7 @@
       "Integrity": "hjIBkvmgxQXbNXK3B9YQ3t06RwLuQSQzC/dpvuB/lMk=",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.11/staticwebassets/V5/lib/jquery/LICENSE.txt"
+      "OriginalItemSpec": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.19/staticwebassets/V5/lib/jquery/LICENSE.txt"
     },
     {
       "Identity": "/home/reaksa/Documents/ASP/blog-asp-dot-net/BlogPost/obj/Debug/net8.0/scopedcss/bundle/BlogPost.styles.css",
@@ -1333,8 +1333,8 @@
       "RelatedAsset": "",
       "AssetTraitName": "",
       "AssetTraitValue": "",
-      "Fingerprint": "qrm1vu0ztn",
-      "Integrity": "hqA2vK14sSkFdj/xUa12ypB63Q0dkIyFOrnENWSl+Rw=",
+      "Fingerprint": "x6naegl4og",
+      "Integrity": "Fw46urxk68fYZz//zI9T/qGMyFX7yruMTyvT+GO9Bng=",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
       "OriginalItemSpec": "wwwroot/css/site.css"
@@ -2640,6 +2640,90 @@
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
       "OriginalItemSpec": "wwwroot/lib/jquery/LICENSE.txt"
+    },
+    {
+      "Identity": "/home/reaksa/Documents/ASP/blog-asp-dot-net/BlogPost/wwwroot/uploads/360_F_1133415400_4v7cVNMbLL6anWBNcuYeNbuZ87BN9JvS_00571eda-6d42-4fc4-b638-0b278c17c1e8.webp",
+      "SourceId": "BlogPost",
+      "SourceType": "Discovered",
+      "ContentRoot": "/home/reaksa/Documents/ASP/blog-asp-dot-net/BlogPost/wwwroot/",
+      "BasePath": "_content/BlogPost",
+      "RelativePath": "uploads/360_F_1133415400_4v7cVNMbLL6anWBNcuYeNbuZ87BN9JvS_00571eda-6d42-4fc4-b638-0b278c17c1e8#[.{fingerprint}]?.webp",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "ijlpip49ap",
+      "Integrity": "Tg8UZNnUD1Bh3pLVosdrm+SxqtG5dvU+g3nYLAie3iY=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot/uploads/360_F_1133415400_4v7cVNMbLL6anWBNcuYeNbuZ87BN9JvS_00571eda-6d42-4fc4-b638-0b278c17c1e8.webp"
+    },
+    {
+      "Identity": "/home/reaksa/Documents/ASP/blog-asp-dot-net/BlogPost/wwwroot/uploads/37b660cb40988dda83c8d345f62c83da_8c8f612a-e6ed-4f26-bc49-aaf84d95e790.webp",
+      "SourceId": "BlogPost",
+      "SourceType": "Discovered",
+      "ContentRoot": "/home/reaksa/Documents/ASP/blog-asp-dot-net/BlogPost/wwwroot/",
+      "BasePath": "_content/BlogPost",
+      "RelativePath": "uploads/37b660cb40988dda83c8d345f62c83da_8c8f612a-e6ed-4f26-bc49-aaf84d95e790#[.{fingerprint}]?.webp",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "bv1wufigoj",
+      "Integrity": "iZRBUQCoBY27dQv86RGR+qxL53QwpTjjTCWv7Wzl0zs=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot/uploads/37b660cb40988dda83c8d345f62c83da_8c8f612a-e6ed-4f26-bc49-aaf84d95e790.webp"
+    },
+    {
+      "Identity": "/home/reaksa/Documents/ASP/blog-asp-dot-net/BlogPost/wwwroot/uploads/Bitmap-MEDIUM_NET-Core-Logo_2colors_Square_Boxed_RGB_0a74c747-282e-476a-8bdc-54adae8c47c6.webp",
+      "SourceId": "BlogPost",
+      "SourceType": "Discovered",
+      "ContentRoot": "/home/reaksa/Documents/ASP/blog-asp-dot-net/BlogPost/wwwroot/",
+      "BasePath": "_content/BlogPost",
+      "RelativePath": "uploads/Bitmap-MEDIUM_NET-Core-Logo_2colors_Square_Boxed_RGB_0a74c747-282e-476a-8bdc-54adae8c47c6#[.{fingerprint}]?.webp",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "kh1iygqwr3",
+      "Integrity": "CBrlTpsPbpVIly+OdN0hq+Qcd4z9N/huQ6qh2YXykdA=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot/uploads/Bitmap-MEDIUM_NET-Core-Logo_2colors_Square_Boxed_RGB_0a74c747-282e-476a-8bdc-54adae8c47c6.webp"
+    },
+    {
+      "Identity": "/home/reaksa/Documents/ASP/blog-asp-dot-net/BlogPost/wwwroot/uploads/depositphotos_40045803-stock-photo-step-by-step-chalk-illustration.webp",
+      "SourceId": "BlogPost",
+      "SourceType": "Discovered",
+      "ContentRoot": "/home/reaksa/Documents/ASP/blog-asp-dot-net/BlogPost/wwwroot/",
+      "BasePath": "_content/BlogPost",
+      "RelativePath": "uploads/depositphotos_40045803-stock-photo-step-by-step-chalk-illustration#[.{fingerprint}]?.webp",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "9p5edhrqt6",
+      "Integrity": "o6rF0sHDCCSJ7mJqQSsgZ9GdcAipO/Bdi+cJKgod27s=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot/uploads/depositphotos_40045803-stock-photo-step-by-step-chalk-illustration.webp"
     }
   ],
   "Endpoints": [
@@ -2666,7 +2750,7 @@
         },
         {
           "Name": "Last-Modified",
-          "Value": "Wed, 27 Aug 2025 16:53:02 GMT"
+          "Value": "Thu, 28 Aug 2025 05:02:54 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -2711,7 +2795,7 @@
         },
         {
           "Name": "Last-Modified",
-          "Value": "Wed, 27 Aug 2025 16:53:02 GMT"
+          "Value": "Thu, 28 Aug 2025 05:02:54 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -2756,7 +2840,7 @@
         },
         {
           "Name": "Last-Modified",
-          "Value": "Wed, 27 Aug 2025 16:53:02 GMT"
+          "Value": "Thu, 28 Aug 2025 05:02:54 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -2793,7 +2877,7 @@
         },
         {
           "Name": "Last-Modified",
-          "Value": "Wed, 27 Aug 2025 16:53:02 GMT"
+          "Value": "Thu, 28 Aug 2025 05:02:54 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -2818,7 +2902,7 @@
         },
         {
           "Name": "Content-Length",
-          "Value": "642"
+          "Value": "4905"
         },
         {
           "Name": "Content-Type",
@@ -2826,11 +2910,11 @@
         },
         {
           "Name": "ETag",
-          "Value": "\"hqA2vK14sSkFdj/xUa12ypB63Q0dkIyFOrnENWSl+Rw=\""
+          "Value": "\"Fw46urxk68fYZz//zI9T/qGMyFX7yruMTyvT+GO9Bng=\""
         },
         {
           "Name": "Last-Modified",
-          "Value": "Wed, 27 Aug 2025 16:42:55 GMT"
+          "Value": "Thu, 28 Aug 2025 05:43:24 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -2840,12 +2924,12 @@
       "EndpointProperties": [
         {
           "Name": "integrity",
-          "Value": "sha256-hqA2vK14sSkFdj/xUa12ypB63Q0dkIyFOrnENWSl+Rw="
+          "Value": "sha256-Fw46urxk68fYZz//zI9T/qGMyFX7yruMTyvT+GO9Bng="
         }
       ]
     },
     {
-      "Route": "css/site.qrm1vu0ztn.css",
+      "Route": "css/site.x6naegl4og.css",
       "AssetFile": "/home/reaksa/Documents/ASP/blog-asp-dot-net/BlogPost/wwwroot/css/site.css",
       "Selectors": [],
       "ResponseHeaders": [
@@ -2855,7 +2939,7 @@
         },
         {
           "Name": "Content-Length",
-          "Value": "642"
+          "Value": "4905"
         },
         {
           "Name": "Content-Type",
@@ -2863,11 +2947,11 @@
         },
         {
           "Name": "ETag",
-          "Value": "\"hqA2vK14sSkFdj/xUa12ypB63Q0dkIyFOrnENWSl+Rw=\""
+          "Value": "\"Fw46urxk68fYZz//zI9T/qGMyFX7yruMTyvT+GO9Bng=\""
         },
         {
           "Name": "Last-Modified",
-          "Value": "Wed, 27 Aug 2025 16:42:55 GMT"
+          "Value": "Thu, 28 Aug 2025 05:43:24 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -2877,7 +2961,7 @@
       "EndpointProperties": [
         {
           "Name": "fingerprint",
-          "Value": "qrm1vu0ztn"
+          "Value": "x6naegl4og"
         },
         {
           "Name": "label",
@@ -2885,7 +2969,7 @@
         },
         {
           "Name": "integrity",
-          "Value": "sha256-hqA2vK14sSkFdj/xUa12ypB63Q0dkIyFOrnENWSl+Rw="
+          "Value": "sha256-Fw46urxk68fYZz//zI9T/qGMyFX7yruMTyvT+GO9Bng="
         }
       ]
     },
@@ -2973,7 +3057,7 @@
     },
     {
       "Route": "Identity/css/site.css",
-      "AssetFile": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.11/staticwebassets/V5/css/site.css",
+      "AssetFile": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.19/staticwebassets/V5/css/site.css",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -2994,7 +3078,7 @@
         },
         {
           "Name": "Last-Modified",
-          "Value": "Mon, 21 Oct 2024 23:38:10 GMT"
+          "Value": "Tue, 22 Jul 2025 18:20:48 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -3010,7 +3094,7 @@
     },
     {
       "Route": "Identity/favicon.ico",
-      "AssetFile": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.11/staticwebassets/V5/favicon.ico",
+      "AssetFile": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.19/staticwebassets/V5/favicon.ico",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -3031,7 +3115,7 @@
         },
         {
           "Name": "Last-Modified",
-          "Value": "Mon, 21 Oct 2024 23:38:10 GMT"
+          "Value": "Tue, 22 Jul 2025 18:20:48 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -3047,7 +3131,7 @@
     },
     {
       "Route": "Identity/js/site.js",
-      "AssetFile": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.11/staticwebassets/V5/js/site.js",
+      "AssetFile": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.19/staticwebassets/V5/js/site.js",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -3068,7 +3152,7 @@
         },
         {
           "Name": "Last-Modified",
-          "Value": "Mon, 21 Oct 2024 23:38:10 GMT"
+          "Value": "Tue, 22 Jul 2025 18:20:48 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -3084,7 +3168,7 @@
     },
     {
       "Route": "Identity/lib/bootstrap/dist/css/bootstrap-grid.css",
-      "AssetFile": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.11/staticwebassets/V5/lib/bootstrap/dist/css/bootstrap-grid.css",
+      "AssetFile": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.19/staticwebassets/V5/lib/bootstrap/dist/css/bootstrap-grid.css",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -3105,7 +3189,7 @@
         },
         {
           "Name": "Last-Modified",
-          "Value": "Mon, 21 Oct 2024 23:38:10 GMT"
+          "Value": "Tue, 22 Jul 2025 18:20:48 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -3121,7 +3205,7 @@
     },
     {
       "Route": "Identity/lib/bootstrap/dist/css/bootstrap-grid.css.map",
-      "AssetFile": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.11/staticwebassets/V5/lib/bootstrap/dist/css/bootstrap-grid.css.map",
+      "AssetFile": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.19/staticwebassets/V5/lib/bootstrap/dist/css/bootstrap-grid.css.map",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -3142,7 +3226,7 @@
         },
         {
           "Name": "Last-Modified",
-          "Value": "Mon, 21 Oct 2024 23:38:10 GMT"
+          "Value": "Tue, 22 Jul 2025 18:20:48 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -3158,7 +3242,7 @@
     },
     {
       "Route": "Identity/lib/bootstrap/dist/css/bootstrap-grid.min.css",
-      "AssetFile": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.11/staticwebassets/V5/lib/bootstrap/dist/css/bootstrap-grid.min.css",
+      "AssetFile": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.19/staticwebassets/V5/lib/bootstrap/dist/css/bootstrap-grid.min.css",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -3179,7 +3263,7 @@
         },
         {
           "Name": "Last-Modified",
-          "Value": "Mon, 21 Oct 2024 23:38:10 GMT"
+          "Value": "Tue, 22 Jul 2025 18:20:48 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -3195,7 +3279,7 @@
     },
     {
       "Route": "Identity/lib/bootstrap/dist/css/bootstrap-grid.min.css.map",
-      "AssetFile": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.11/staticwebassets/V5/lib/bootstrap/dist/css/bootstrap-grid.min.css.map",
+      "AssetFile": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.19/staticwebassets/V5/lib/bootstrap/dist/css/bootstrap-grid.min.css.map",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -3216,7 +3300,7 @@
         },
         {
           "Name": "Last-Modified",
-          "Value": "Mon, 21 Oct 2024 23:38:10 GMT"
+          "Value": "Tue, 22 Jul 2025 18:20:48 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -3232,7 +3316,7 @@
     },
     {
       "Route": "Identity/lib/bootstrap/dist/css/bootstrap-grid.rtl.css",
-      "AssetFile": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.11/staticwebassets/V5/lib/bootstrap/dist/css/bootstrap-grid.rtl.css",
+      "AssetFile": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.19/staticwebassets/V5/lib/bootstrap/dist/css/bootstrap-grid.rtl.css",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -3253,7 +3337,7 @@
         },
         {
           "Name": "Last-Modified",
-          "Value": "Mon, 21 Oct 2024 23:38:10 GMT"
+          "Value": "Tue, 22 Jul 2025 18:20:48 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -3269,7 +3353,7 @@
     },
     {
       "Route": "Identity/lib/bootstrap/dist/css/bootstrap-grid.rtl.css.map",
-      "AssetFile": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.11/staticwebassets/V5/lib/bootstrap/dist/css/bootstrap-grid.rtl.css.map",
+      "AssetFile": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.19/staticwebassets/V5/lib/bootstrap/dist/css/bootstrap-grid.rtl.css.map",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -3290,7 +3374,7 @@
         },
         {
           "Name": "Last-Modified",
-          "Value": "Mon, 21 Oct 2024 23:38:10 GMT"
+          "Value": "Tue, 22 Jul 2025 18:20:48 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -3306,7 +3390,7 @@
     },
     {
       "Route": "Identity/lib/bootstrap/dist/css/bootstrap-grid.rtl.min.css",
-      "AssetFile": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.11/staticwebassets/V5/lib/bootstrap/dist/css/bootstrap-grid.rtl.min.css",
+      "AssetFile": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.19/staticwebassets/V5/lib/bootstrap/dist/css/bootstrap-grid.rtl.min.css",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -3327,7 +3411,7 @@
         },
         {
           "Name": "Last-Modified",
-          "Value": "Mon, 21 Oct 2024 23:38:10 GMT"
+          "Value": "Tue, 22 Jul 2025 18:20:48 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -3343,7 +3427,7 @@
     },
     {
       "Route": "Identity/lib/bootstrap/dist/css/bootstrap-grid.rtl.min.css.map",
-      "AssetFile": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.11/staticwebassets/V5/lib/bootstrap/dist/css/bootstrap-grid.rtl.min.css.map",
+      "AssetFile": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.19/staticwebassets/V5/lib/bootstrap/dist/css/bootstrap-grid.rtl.min.css.map",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -3364,7 +3448,7 @@
         },
         {
           "Name": "Last-Modified",
-          "Value": "Mon, 21 Oct 2024 23:38:10 GMT"
+          "Value": "Tue, 22 Jul 2025 18:20:48 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -3380,7 +3464,7 @@
     },
     {
       "Route": "Identity/lib/bootstrap/dist/css/bootstrap-reboot.css",
-      "AssetFile": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.11/staticwebassets/V5/lib/bootstrap/dist/css/bootstrap-reboot.css",
+      "AssetFile": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.19/staticwebassets/V5/lib/bootstrap/dist/css/bootstrap-reboot.css",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -3401,7 +3485,7 @@
         },
         {
           "Name": "Last-Modified",
-          "Value": "Mon, 21 Oct 2024 23:38:10 GMT"
+          "Value": "Tue, 22 Jul 2025 18:20:48 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -3417,7 +3501,7 @@
     },
     {
       "Route": "Identity/lib/bootstrap/dist/css/bootstrap-reboot.css.map",
-      "AssetFile": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.11/staticwebassets/V5/lib/bootstrap/dist/css/bootstrap-reboot.css.map",
+      "AssetFile": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.19/staticwebassets/V5/lib/bootstrap/dist/css/bootstrap-reboot.css.map",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -3438,7 +3522,7 @@
         },
         {
           "Name": "Last-Modified",
-          "Value": "Mon, 21 Oct 2024 23:38:10 GMT"
+          "Value": "Tue, 22 Jul 2025 18:20:48 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -3454,7 +3538,7 @@
     },
     {
       "Route": "Identity/lib/bootstrap/dist/css/bootstrap-reboot.min.css",
-      "AssetFile": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.11/staticwebassets/V5/lib/bootstrap/dist/css/bootstrap-reboot.min.css",
+      "AssetFile": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.19/staticwebassets/V5/lib/bootstrap/dist/css/bootstrap-reboot.min.css",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -3475,7 +3559,7 @@
         },
         {
           "Name": "Last-Modified",
-          "Value": "Mon, 21 Oct 2024 23:38:10 GMT"
+          "Value": "Tue, 22 Jul 2025 18:20:48 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -3491,7 +3575,7 @@
     },
     {
       "Route": "Identity/lib/bootstrap/dist/css/bootstrap-reboot.min.css.map",
-      "AssetFile": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.11/staticwebassets/V5/lib/bootstrap/dist/css/bootstrap-reboot.min.css.map",
+      "AssetFile": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.19/staticwebassets/V5/lib/bootstrap/dist/css/bootstrap-reboot.min.css.map",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -3512,7 +3596,7 @@
         },
         {
           "Name": "Last-Modified",
-          "Value": "Mon, 21 Oct 2024 23:38:10 GMT"
+          "Value": "Tue, 22 Jul 2025 18:20:48 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -3528,7 +3612,7 @@
     },
     {
       "Route": "Identity/lib/bootstrap/dist/css/bootstrap-reboot.rtl.css",
-      "AssetFile": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.11/staticwebassets/V5/lib/bootstrap/dist/css/bootstrap-reboot.rtl.css",
+      "AssetFile": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.19/staticwebassets/V5/lib/bootstrap/dist/css/bootstrap-reboot.rtl.css",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -3549,7 +3633,7 @@
         },
         {
           "Name": "Last-Modified",
-          "Value": "Mon, 21 Oct 2024 23:38:10 GMT"
+          "Value": "Tue, 22 Jul 2025 18:20:48 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -3565,7 +3649,7 @@
     },
     {
       "Route": "Identity/lib/bootstrap/dist/css/bootstrap-reboot.rtl.css.map",
-      "AssetFile": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.11/staticwebassets/V5/lib/bootstrap/dist/css/bootstrap-reboot.rtl.css.map",
+      "AssetFile": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.19/staticwebassets/V5/lib/bootstrap/dist/css/bootstrap-reboot.rtl.css.map",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -3586,7 +3670,7 @@
         },
         {
           "Name": "Last-Modified",
-          "Value": "Mon, 21 Oct 2024 23:38:10 GMT"
+          "Value": "Tue, 22 Jul 2025 18:20:48 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -3602,7 +3686,7 @@
     },
     {
       "Route": "Identity/lib/bootstrap/dist/css/bootstrap-reboot.rtl.min.css",
-      "AssetFile": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.11/staticwebassets/V5/lib/bootstrap/dist/css/bootstrap-reboot.rtl.min.css",
+      "AssetFile": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.19/staticwebassets/V5/lib/bootstrap/dist/css/bootstrap-reboot.rtl.min.css",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -3623,7 +3707,7 @@
         },
         {
           "Name": "Last-Modified",
-          "Value": "Mon, 21 Oct 2024 23:38:10 GMT"
+          "Value": "Tue, 22 Jul 2025 18:20:48 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -3639,7 +3723,7 @@
     },
     {
       "Route": "Identity/lib/bootstrap/dist/css/bootstrap-reboot.rtl.min.css.map",
-      "AssetFile": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.11/staticwebassets/V5/lib/bootstrap/dist/css/bootstrap-reboot.rtl.min.css.map",
+      "AssetFile": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.19/staticwebassets/V5/lib/bootstrap/dist/css/bootstrap-reboot.rtl.min.css.map",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -3660,7 +3744,7 @@
         },
         {
           "Name": "Last-Modified",
-          "Value": "Mon, 21 Oct 2024 23:38:10 GMT"
+          "Value": "Tue, 22 Jul 2025 18:20:48 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -3676,7 +3760,7 @@
     },
     {
       "Route": "Identity/lib/bootstrap/dist/css/bootstrap-utilities.css",
-      "AssetFile": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.11/staticwebassets/V5/lib/bootstrap/dist/css/bootstrap-utilities.css",
+      "AssetFile": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.19/staticwebassets/V5/lib/bootstrap/dist/css/bootstrap-utilities.css",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -3697,7 +3781,7 @@
         },
         {
           "Name": "Last-Modified",
-          "Value": "Mon, 21 Oct 2024 23:38:10 GMT"
+          "Value": "Tue, 22 Jul 2025 18:20:48 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -3713,7 +3797,7 @@
     },
     {
       "Route": "Identity/lib/bootstrap/dist/css/bootstrap-utilities.css.map",
-      "AssetFile": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.11/staticwebassets/V5/lib/bootstrap/dist/css/bootstrap-utilities.css.map",
+      "AssetFile": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.19/staticwebassets/V5/lib/bootstrap/dist/css/bootstrap-utilities.css.map",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -3734,7 +3818,7 @@
         },
         {
           "Name": "Last-Modified",
-          "Value": "Mon, 21 Oct 2024 23:38:10 GMT"
+          "Value": "Tue, 22 Jul 2025 18:20:48 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -3750,7 +3834,7 @@
     },
     {
       "Route": "Identity/lib/bootstrap/dist/css/bootstrap-utilities.min.css",
-      "AssetFile": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.11/staticwebassets/V5/lib/bootstrap/dist/css/bootstrap-utilities.min.css",
+      "AssetFile": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.19/staticwebassets/V5/lib/bootstrap/dist/css/bootstrap-utilities.min.css",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -3771,7 +3855,7 @@
         },
         {
           "Name": "Last-Modified",
-          "Value": "Mon, 21 Oct 2024 23:38:10 GMT"
+          "Value": "Tue, 22 Jul 2025 18:20:48 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -3787,7 +3871,7 @@
     },
     {
       "Route": "Identity/lib/bootstrap/dist/css/bootstrap-utilities.min.css.map",
-      "AssetFile": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.11/staticwebassets/V5/lib/bootstrap/dist/css/bootstrap-utilities.min.css.map",
+      "AssetFile": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.19/staticwebassets/V5/lib/bootstrap/dist/css/bootstrap-utilities.min.css.map",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -3808,7 +3892,7 @@
         },
         {
           "Name": "Last-Modified",
-          "Value": "Mon, 21 Oct 2024 23:38:10 GMT"
+          "Value": "Tue, 22 Jul 2025 18:20:48 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -3824,7 +3908,7 @@
     },
     {
       "Route": "Identity/lib/bootstrap/dist/css/bootstrap-utilities.rtl.css",
-      "AssetFile": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.11/staticwebassets/V5/lib/bootstrap/dist/css/bootstrap-utilities.rtl.css",
+      "AssetFile": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.19/staticwebassets/V5/lib/bootstrap/dist/css/bootstrap-utilities.rtl.css",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -3845,7 +3929,7 @@
         },
         {
           "Name": "Last-Modified",
-          "Value": "Mon, 21 Oct 2024 23:38:10 GMT"
+          "Value": "Tue, 22 Jul 2025 18:20:48 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -3861,7 +3945,7 @@
     },
     {
       "Route": "Identity/lib/bootstrap/dist/css/bootstrap-utilities.rtl.css.map",
-      "AssetFile": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.11/staticwebassets/V5/lib/bootstrap/dist/css/bootstrap-utilities.rtl.css.map",
+      "AssetFile": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.19/staticwebassets/V5/lib/bootstrap/dist/css/bootstrap-utilities.rtl.css.map",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -3882,7 +3966,7 @@
         },
         {
           "Name": "Last-Modified",
-          "Value": "Mon, 21 Oct 2024 23:38:10 GMT"
+          "Value": "Tue, 22 Jul 2025 18:20:48 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -3898,7 +3982,7 @@
     },
     {
       "Route": "Identity/lib/bootstrap/dist/css/bootstrap-utilities.rtl.min.css",
-      "AssetFile": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.11/staticwebassets/V5/lib/bootstrap/dist/css/bootstrap-utilities.rtl.min.css",
+      "AssetFile": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.19/staticwebassets/V5/lib/bootstrap/dist/css/bootstrap-utilities.rtl.min.css",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -3919,7 +4003,7 @@
         },
         {
           "Name": "Last-Modified",
-          "Value": "Mon, 21 Oct 2024 23:38:10 GMT"
+          "Value": "Tue, 22 Jul 2025 18:20:48 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -3935,7 +4019,7 @@
     },
     {
       "Route": "Identity/lib/bootstrap/dist/css/bootstrap-utilities.rtl.min.css.map",
-      "AssetFile": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.11/staticwebassets/V5/lib/bootstrap/dist/css/bootstrap-utilities.rtl.min.css.map",
+      "AssetFile": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.19/staticwebassets/V5/lib/bootstrap/dist/css/bootstrap-utilities.rtl.min.css.map",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -3956,7 +4040,7 @@
         },
         {
           "Name": "Last-Modified",
-          "Value": "Mon, 21 Oct 2024 23:38:10 GMT"
+          "Value": "Tue, 22 Jul 2025 18:20:48 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -3972,7 +4056,7 @@
     },
     {
       "Route": "Identity/lib/bootstrap/dist/css/bootstrap.css",
-      "AssetFile": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.11/staticwebassets/V5/lib/bootstrap/dist/css/bootstrap.css",
+      "AssetFile": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.19/staticwebassets/V5/lib/bootstrap/dist/css/bootstrap.css",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -3993,7 +4077,7 @@
         },
         {
           "Name": "Last-Modified",
-          "Value": "Mon, 21 Oct 2024 23:38:10 GMT"
+          "Value": "Tue, 22 Jul 2025 18:20:48 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -4009,7 +4093,7 @@
     },
     {
       "Route": "Identity/lib/bootstrap/dist/css/bootstrap.css.map",
-      "AssetFile": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.11/staticwebassets/V5/lib/bootstrap/dist/css/bootstrap.css.map",
+      "AssetFile": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.19/staticwebassets/V5/lib/bootstrap/dist/css/bootstrap.css.map",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -4030,7 +4114,7 @@
         },
         {
           "Name": "Last-Modified",
-          "Value": "Mon, 21 Oct 2024 23:38:10 GMT"
+          "Value": "Tue, 22 Jul 2025 18:20:48 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -4046,7 +4130,7 @@
     },
     {
       "Route": "Identity/lib/bootstrap/dist/css/bootstrap.min.css",
-      "AssetFile": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.11/staticwebassets/V5/lib/bootstrap/dist/css/bootstrap.min.css",
+      "AssetFile": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.19/staticwebassets/V5/lib/bootstrap/dist/css/bootstrap.min.css",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -4067,7 +4151,7 @@
         },
         {
           "Name": "Last-Modified",
-          "Value": "Mon, 21 Oct 2024 23:38:10 GMT"
+          "Value": "Tue, 22 Jul 2025 18:20:48 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -4083,7 +4167,7 @@
     },
     {
       "Route": "Identity/lib/bootstrap/dist/css/bootstrap.min.css.map",
-      "AssetFile": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.11/staticwebassets/V5/lib/bootstrap/dist/css/bootstrap.min.css.map",
+      "AssetFile": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.19/staticwebassets/V5/lib/bootstrap/dist/css/bootstrap.min.css.map",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -4104,7 +4188,7 @@
         },
         {
           "Name": "Last-Modified",
-          "Value": "Mon, 21 Oct 2024 23:38:10 GMT"
+          "Value": "Tue, 22 Jul 2025 18:20:48 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -4120,7 +4204,7 @@
     },
     {
       "Route": "Identity/lib/bootstrap/dist/css/bootstrap.rtl.css",
-      "AssetFile": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.11/staticwebassets/V5/lib/bootstrap/dist/css/bootstrap.rtl.css",
+      "AssetFile": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.19/staticwebassets/V5/lib/bootstrap/dist/css/bootstrap.rtl.css",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -4141,7 +4225,7 @@
         },
         {
           "Name": "Last-Modified",
-          "Value": "Mon, 21 Oct 2024 23:38:10 GMT"
+          "Value": "Tue, 22 Jul 2025 18:20:48 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -4157,7 +4241,7 @@
     },
     {
       "Route": "Identity/lib/bootstrap/dist/css/bootstrap.rtl.css.map",
-      "AssetFile": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.11/staticwebassets/V5/lib/bootstrap/dist/css/bootstrap.rtl.css.map",
+      "AssetFile": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.19/staticwebassets/V5/lib/bootstrap/dist/css/bootstrap.rtl.css.map",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -4178,7 +4262,7 @@
         },
         {
           "Name": "Last-Modified",
-          "Value": "Mon, 21 Oct 2024 23:38:10 GMT"
+          "Value": "Tue, 22 Jul 2025 18:20:48 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -4194,7 +4278,7 @@
     },
     {
       "Route": "Identity/lib/bootstrap/dist/css/bootstrap.rtl.min.css",
-      "AssetFile": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.11/staticwebassets/V5/lib/bootstrap/dist/css/bootstrap.rtl.min.css",
+      "AssetFile": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.19/staticwebassets/V5/lib/bootstrap/dist/css/bootstrap.rtl.min.css",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -4215,7 +4299,7 @@
         },
         {
           "Name": "Last-Modified",
-          "Value": "Mon, 21 Oct 2024 23:38:10 GMT"
+          "Value": "Tue, 22 Jul 2025 18:20:48 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -4231,7 +4315,7 @@
     },
     {
       "Route": "Identity/lib/bootstrap/dist/css/bootstrap.rtl.min.css.map",
-      "AssetFile": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.11/staticwebassets/V5/lib/bootstrap/dist/css/bootstrap.rtl.min.css.map",
+      "AssetFile": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.19/staticwebassets/V5/lib/bootstrap/dist/css/bootstrap.rtl.min.css.map",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -4252,7 +4336,7 @@
         },
         {
           "Name": "Last-Modified",
-          "Value": "Mon, 21 Oct 2024 23:38:10 GMT"
+          "Value": "Tue, 22 Jul 2025 18:20:48 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -4268,7 +4352,7 @@
     },
     {
       "Route": "Identity/lib/bootstrap/dist/js/bootstrap.bundle.js",
-      "AssetFile": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.11/staticwebassets/V5/lib/bootstrap/dist/js/bootstrap.bundle.js",
+      "AssetFile": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.19/staticwebassets/V5/lib/bootstrap/dist/js/bootstrap.bundle.js",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -4289,7 +4373,7 @@
         },
         {
           "Name": "Last-Modified",
-          "Value": "Mon, 21 Oct 2024 23:38:10 GMT"
+          "Value": "Tue, 22 Jul 2025 18:20:48 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -4305,7 +4389,7 @@
     },
     {
       "Route": "Identity/lib/bootstrap/dist/js/bootstrap.bundle.js.map",
-      "AssetFile": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.11/staticwebassets/V5/lib/bootstrap/dist/js/bootstrap.bundle.js.map",
+      "AssetFile": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.19/staticwebassets/V5/lib/bootstrap/dist/js/bootstrap.bundle.js.map",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -4326,7 +4410,7 @@
         },
         {
           "Name": "Last-Modified",
-          "Value": "Mon, 21 Oct 2024 23:38:10 GMT"
+          "Value": "Tue, 22 Jul 2025 18:20:48 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -4342,7 +4426,7 @@
     },
     {
       "Route": "Identity/lib/bootstrap/dist/js/bootstrap.bundle.min.js",
-      "AssetFile": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.11/staticwebassets/V5/lib/bootstrap/dist/js/bootstrap.bundle.min.js",
+      "AssetFile": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.19/staticwebassets/V5/lib/bootstrap/dist/js/bootstrap.bundle.min.js",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -4363,7 +4447,7 @@
         },
         {
           "Name": "Last-Modified",
-          "Value": "Mon, 21 Oct 2024 23:38:10 GMT"
+          "Value": "Tue, 22 Jul 2025 18:20:48 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -4379,7 +4463,7 @@
     },
     {
       "Route": "Identity/lib/bootstrap/dist/js/bootstrap.bundle.min.js.map",
-      "AssetFile": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.11/staticwebassets/V5/lib/bootstrap/dist/js/bootstrap.bundle.min.js.map",
+      "AssetFile": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.19/staticwebassets/V5/lib/bootstrap/dist/js/bootstrap.bundle.min.js.map",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -4400,7 +4484,7 @@
         },
         {
           "Name": "Last-Modified",
-          "Value": "Mon, 21 Oct 2024 23:38:10 GMT"
+          "Value": "Tue, 22 Jul 2025 18:20:48 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -4416,7 +4500,7 @@
     },
     {
       "Route": "Identity/lib/bootstrap/dist/js/bootstrap.esm.js",
-      "AssetFile": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.11/staticwebassets/V5/lib/bootstrap/dist/js/bootstrap.esm.js",
+      "AssetFile": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.19/staticwebassets/V5/lib/bootstrap/dist/js/bootstrap.esm.js",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -4437,7 +4521,7 @@
         },
         {
           "Name": "Last-Modified",
-          "Value": "Mon, 21 Oct 2024 23:38:10 GMT"
+          "Value": "Tue, 22 Jul 2025 18:20:48 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -4453,7 +4537,7 @@
     },
     {
       "Route": "Identity/lib/bootstrap/dist/js/bootstrap.esm.js.map",
-      "AssetFile": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.11/staticwebassets/V5/lib/bootstrap/dist/js/bootstrap.esm.js.map",
+      "AssetFile": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.19/staticwebassets/V5/lib/bootstrap/dist/js/bootstrap.esm.js.map",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -4474,7 +4558,7 @@
         },
         {
           "Name": "Last-Modified",
-          "Value": "Mon, 21 Oct 2024 23:38:10 GMT"
+          "Value": "Tue, 22 Jul 2025 18:20:48 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -4490,7 +4574,7 @@
     },
     {
       "Route": "Identity/lib/bootstrap/dist/js/bootstrap.esm.min.js",
-      "AssetFile": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.11/staticwebassets/V5/lib/bootstrap/dist/js/bootstrap.esm.min.js",
+      "AssetFile": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.19/staticwebassets/V5/lib/bootstrap/dist/js/bootstrap.esm.min.js",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -4511,7 +4595,7 @@
         },
         {
           "Name": "Last-Modified",
-          "Value": "Mon, 21 Oct 2024 23:38:10 GMT"
+          "Value": "Tue, 22 Jul 2025 18:20:48 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -4527,7 +4611,7 @@
     },
     {
       "Route": "Identity/lib/bootstrap/dist/js/bootstrap.esm.min.js.map",
-      "AssetFile": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.11/staticwebassets/V5/lib/bootstrap/dist/js/bootstrap.esm.min.js.map",
+      "AssetFile": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.19/staticwebassets/V5/lib/bootstrap/dist/js/bootstrap.esm.min.js.map",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -4548,7 +4632,7 @@
         },
         {
           "Name": "Last-Modified",
-          "Value": "Mon, 21 Oct 2024 23:38:10 GMT"
+          "Value": "Tue, 22 Jul 2025 18:20:48 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -4564,7 +4648,7 @@
     },
     {
       "Route": "Identity/lib/bootstrap/dist/js/bootstrap.js",
-      "AssetFile": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.11/staticwebassets/V5/lib/bootstrap/dist/js/bootstrap.js",
+      "AssetFile": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.19/staticwebassets/V5/lib/bootstrap/dist/js/bootstrap.js",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -4585,7 +4669,7 @@
         },
         {
           "Name": "Last-Modified",
-          "Value": "Mon, 21 Oct 2024 23:38:10 GMT"
+          "Value": "Tue, 22 Jul 2025 18:20:48 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -4601,7 +4685,7 @@
     },
     {
       "Route": "Identity/lib/bootstrap/dist/js/bootstrap.js.map",
-      "AssetFile": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.11/staticwebassets/V5/lib/bootstrap/dist/js/bootstrap.js.map",
+      "AssetFile": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.19/staticwebassets/V5/lib/bootstrap/dist/js/bootstrap.js.map",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -4622,7 +4706,7 @@
         },
         {
           "Name": "Last-Modified",
-          "Value": "Mon, 21 Oct 2024 23:38:10 GMT"
+          "Value": "Tue, 22 Jul 2025 18:20:48 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -4638,7 +4722,7 @@
     },
     {
       "Route": "Identity/lib/bootstrap/dist/js/bootstrap.min.js",
-      "AssetFile": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.11/staticwebassets/V5/lib/bootstrap/dist/js/bootstrap.min.js",
+      "AssetFile": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.19/staticwebassets/V5/lib/bootstrap/dist/js/bootstrap.min.js",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -4659,7 +4743,7 @@
         },
         {
           "Name": "Last-Modified",
-          "Value": "Mon, 21 Oct 2024 23:38:10 GMT"
+          "Value": "Tue, 22 Jul 2025 18:20:48 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -4675,7 +4759,7 @@
     },
     {
       "Route": "Identity/lib/bootstrap/dist/js/bootstrap.min.js.map",
-      "AssetFile": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.11/staticwebassets/V5/lib/bootstrap/dist/js/bootstrap.min.js.map",
+      "AssetFile": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.19/staticwebassets/V5/lib/bootstrap/dist/js/bootstrap.min.js.map",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -4696,7 +4780,7 @@
         },
         {
           "Name": "Last-Modified",
-          "Value": "Mon, 21 Oct 2024 23:38:10 GMT"
+          "Value": "Tue, 22 Jul 2025 18:20:48 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -4712,7 +4796,7 @@
     },
     {
       "Route": "Identity/lib/bootstrap/LICENSE",
-      "AssetFile": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.11/staticwebassets/V5/lib/bootstrap/LICENSE",
+      "AssetFile": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.19/staticwebassets/V5/lib/bootstrap/LICENSE",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -4733,7 +4817,7 @@
         },
         {
           "Name": "Last-Modified",
-          "Value": "Mon, 21 Oct 2024 23:38:10 GMT"
+          "Value": "Tue, 22 Jul 2025 18:20:48 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -4749,7 +4833,7 @@
     },
     {
       "Route": "Identity/lib/jquery-validation-unobtrusive/jquery.validate.unobtrusive.js",
-      "AssetFile": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.11/staticwebassets/V5/lib/jquery-validation-unobtrusive/jquery.validate.unobtrusive.js",
+      "AssetFile": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.19/staticwebassets/V5/lib/jquery-validation-unobtrusive/jquery.validate.unobtrusive.js",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -4770,7 +4854,7 @@
         },
         {
           "Name": "Last-Modified",
-          "Value": "Mon, 21 Oct 2024 23:38:10 GMT"
+          "Value": "Tue, 22 Jul 2025 18:20:48 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -4786,7 +4870,7 @@
     },
     {
       "Route": "Identity/lib/jquery-validation-unobtrusive/jquery.validate.unobtrusive.min.js",
-      "AssetFile": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.11/staticwebassets/V5/lib/jquery-validation-unobtrusive/jquery.validate.unobtrusive.min.js",
+      "AssetFile": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.19/staticwebassets/V5/lib/jquery-validation-unobtrusive/jquery.validate.unobtrusive.min.js",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -4807,7 +4891,7 @@
         },
         {
           "Name": "Last-Modified",
-          "Value": "Mon, 21 Oct 2024 23:38:10 GMT"
+          "Value": "Tue, 22 Jul 2025 18:20:48 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -4823,7 +4907,7 @@
     },
     {
       "Route": "Identity/lib/jquery-validation-unobtrusive/LICENSE.txt",
-      "AssetFile": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.11/staticwebassets/V5/lib/jquery-validation-unobtrusive/LICENSE.txt",
+      "AssetFile": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.19/staticwebassets/V5/lib/jquery-validation-unobtrusive/LICENSE.txt",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -4844,7 +4928,7 @@
         },
         {
           "Name": "Last-Modified",
-          "Value": "Mon, 21 Oct 2024 23:38:10 GMT"
+          "Value": "Tue, 22 Jul 2025 18:20:48 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -4860,7 +4944,7 @@
     },
     {
       "Route": "Identity/lib/jquery-validation/dist/additional-methods.js",
-      "AssetFile": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.11/staticwebassets/V5/lib/jquery-validation/dist/additional-methods.js",
+      "AssetFile": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.19/staticwebassets/V5/lib/jquery-validation/dist/additional-methods.js",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -4881,7 +4965,7 @@
         },
         {
           "Name": "Last-Modified",
-          "Value": "Mon, 21 Oct 2024 23:38:10 GMT"
+          "Value": "Tue, 22 Jul 2025 18:20:48 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -4897,7 +4981,7 @@
     },
     {
       "Route": "Identity/lib/jquery-validation/dist/additional-methods.min.js",
-      "AssetFile": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.11/staticwebassets/V5/lib/jquery-validation/dist/additional-methods.min.js",
+      "AssetFile": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.19/staticwebassets/V5/lib/jquery-validation/dist/additional-methods.min.js",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -4918,7 +5002,7 @@
         },
         {
           "Name": "Last-Modified",
-          "Value": "Mon, 21 Oct 2024 23:38:10 GMT"
+          "Value": "Tue, 22 Jul 2025 18:20:48 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -4934,7 +5018,7 @@
     },
     {
       "Route": "Identity/lib/jquery-validation/dist/jquery.validate.js",
-      "AssetFile": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.11/staticwebassets/V5/lib/jquery-validation/dist/jquery.validate.js",
+      "AssetFile": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.19/staticwebassets/V5/lib/jquery-validation/dist/jquery.validate.js",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -4955,7 +5039,7 @@
         },
         {
           "Name": "Last-Modified",
-          "Value": "Mon, 21 Oct 2024 23:38:10 GMT"
+          "Value": "Tue, 22 Jul 2025 18:20:48 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -4971,7 +5055,7 @@
     },
     {
       "Route": "Identity/lib/jquery-validation/dist/jquery.validate.min.js",
-      "AssetFile": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.11/staticwebassets/V5/lib/jquery-validation/dist/jquery.validate.min.js",
+      "AssetFile": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.19/staticwebassets/V5/lib/jquery-validation/dist/jquery.validate.min.js",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -4992,7 +5076,7 @@
         },
         {
           "Name": "Last-Modified",
-          "Value": "Mon, 21 Oct 2024 23:38:10 GMT"
+          "Value": "Tue, 22 Jul 2025 18:20:48 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -5008,7 +5092,7 @@
     },
     {
       "Route": "Identity/lib/jquery-validation/LICENSE.md",
-      "AssetFile": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.11/staticwebassets/V5/lib/jquery-validation/LICENSE.md",
+      "AssetFile": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.19/staticwebassets/V5/lib/jquery-validation/LICENSE.md",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -5029,7 +5113,7 @@
         },
         {
           "Name": "Last-Modified",
-          "Value": "Mon, 21 Oct 2024 23:38:10 GMT"
+          "Value": "Tue, 22 Jul 2025 18:20:48 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -5045,7 +5129,7 @@
     },
     {
       "Route": "Identity/lib/jquery/dist/jquery.js",
-      "AssetFile": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.11/staticwebassets/V5/lib/jquery/dist/jquery.js",
+      "AssetFile": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.19/staticwebassets/V5/lib/jquery/dist/jquery.js",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -5066,7 +5150,7 @@
         },
         {
           "Name": "Last-Modified",
-          "Value": "Mon, 21 Oct 2024 23:38:10 GMT"
+          "Value": "Tue, 22 Jul 2025 18:20:48 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -5082,7 +5166,7 @@
     },
     {
       "Route": "Identity/lib/jquery/dist/jquery.min.js",
-      "AssetFile": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.11/staticwebassets/V5/lib/jquery/dist/jquery.min.js",
+      "AssetFile": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.19/staticwebassets/V5/lib/jquery/dist/jquery.min.js",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -5103,7 +5187,7 @@
         },
         {
           "Name": "Last-Modified",
-          "Value": "Mon, 21 Oct 2024 23:38:10 GMT"
+          "Value": "Tue, 22 Jul 2025 18:20:48 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -5119,7 +5203,7 @@
     },
     {
       "Route": "Identity/lib/jquery/dist/jquery.min.map",
-      "AssetFile": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.11/staticwebassets/V5/lib/jquery/dist/jquery.min.map",
+      "AssetFile": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.19/staticwebassets/V5/lib/jquery/dist/jquery.min.map",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -5140,7 +5224,7 @@
         },
         {
           "Name": "Last-Modified",
-          "Value": "Mon, 21 Oct 2024 23:38:10 GMT"
+          "Value": "Tue, 22 Jul 2025 18:20:48 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -5156,7 +5240,7 @@
     },
     {
       "Route": "Identity/lib/jquery/LICENSE.txt",
-      "AssetFile": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.11/staticwebassets/V5/lib/jquery/LICENSE.txt",
+      "AssetFile": "/home/reaksa/.nuget/packages/microsoft.aspnetcore.identity.ui/8.0.19/staticwebassets/V5/lib/jquery/LICENSE.txt",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -5177,7 +5261,7 @@
         },
         {
           "Name": "Last-Modified",
-          "Value": "Mon, 21 Oct 2024 23:38:10 GMT"
+          "Value": "Tue, 22 Jul 2025 18:20:48 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -10190,6 +10274,334 @@
         {
           "Name": "integrity",
           "Value": "sha256-kR0ThRjy07+hq4p08nfdkjN+pI94Gj2rK5lyE0buITU="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/360_F_1133415400_4v7cVNMbLL6anWBNcuYeNbuZ87BN9JvS_00571eda-6d42-4fc4-b638-0b278c17c1e8.ijlpip49ap.webp",
+      "AssetFile": "/home/reaksa/Documents/ASP/blog-asp-dot-net/BlogPost/wwwroot/uploads/360_F_1133415400_4v7cVNMbLL6anWBNcuYeNbuZ87BN9JvS_00571eda-6d42-4fc4-b638-0b278c17c1e8.webp",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "9106"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/webp"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"Tg8UZNnUD1Bh3pLVosdrm+SxqtG5dvU+g3nYLAie3iY=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 28 Aug 2025 02:09:52 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "ijlpip49ap"
+        },
+        {
+          "Name": "label",
+          "Value": "uploads/360_F_1133415400_4v7cVNMbLL6anWBNcuYeNbuZ87BN9JvS_00571eda-6d42-4fc4-b638-0b278c17c1e8.webp"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-Tg8UZNnUD1Bh3pLVosdrm+SxqtG5dvU+g3nYLAie3iY="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/360_F_1133415400_4v7cVNMbLL6anWBNcuYeNbuZ87BN9JvS_00571eda-6d42-4fc4-b638-0b278c17c1e8.webp",
+      "AssetFile": "/home/reaksa/Documents/ASP/blog-asp-dot-net/BlogPost/wwwroot/uploads/360_F_1133415400_4v7cVNMbLL6anWBNcuYeNbuZ87BN9JvS_00571eda-6d42-4fc4-b638-0b278c17c1e8.webp",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "9106"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/webp"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"Tg8UZNnUD1Bh3pLVosdrm+SxqtG5dvU+g3nYLAie3iY=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 28 Aug 2025 02:09:52 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-Tg8UZNnUD1Bh3pLVosdrm+SxqtG5dvU+g3nYLAie3iY="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/37b660cb40988dda83c8d345f62c83da_8c8f612a-e6ed-4f26-bc49-aaf84d95e790.bv1wufigoj.webp",
+      "AssetFile": "/home/reaksa/Documents/ASP/blog-asp-dot-net/BlogPost/wwwroot/uploads/37b660cb40988dda83c8d345f62c83da_8c8f612a-e6ed-4f26-bc49-aaf84d95e790.webp",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "24156"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/webp"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"iZRBUQCoBY27dQv86RGR+qxL53QwpTjjTCWv7Wzl0zs=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 28 Aug 2025 02:08:51 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "bv1wufigoj"
+        },
+        {
+          "Name": "label",
+          "Value": "uploads/37b660cb40988dda83c8d345f62c83da_8c8f612a-e6ed-4f26-bc49-aaf84d95e790.webp"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-iZRBUQCoBY27dQv86RGR+qxL53QwpTjjTCWv7Wzl0zs="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/37b660cb40988dda83c8d345f62c83da_8c8f612a-e6ed-4f26-bc49-aaf84d95e790.webp",
+      "AssetFile": "/home/reaksa/Documents/ASP/blog-asp-dot-net/BlogPost/wwwroot/uploads/37b660cb40988dda83c8d345f62c83da_8c8f612a-e6ed-4f26-bc49-aaf84d95e790.webp",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "24156"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/webp"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"iZRBUQCoBY27dQv86RGR+qxL53QwpTjjTCWv7Wzl0zs=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 28 Aug 2025 02:08:51 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-iZRBUQCoBY27dQv86RGR+qxL53QwpTjjTCWv7Wzl0zs="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/Bitmap-MEDIUM_NET-Core-Logo_2colors_Square_Boxed_RGB_0a74c747-282e-476a-8bdc-54adae8c47c6.kh1iygqwr3.webp",
+      "AssetFile": "/home/reaksa/Documents/ASP/blog-asp-dot-net/BlogPost/wwwroot/uploads/Bitmap-MEDIUM_NET-Core-Logo_2colors_Square_Boxed_RGB_0a74c747-282e-476a-8bdc-54adae8c47c6.webp",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "6710"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/webp"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"CBrlTpsPbpVIly+OdN0hq+Qcd4z9N/huQ6qh2YXykdA=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 28 Aug 2025 02:07:44 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "kh1iygqwr3"
+        },
+        {
+          "Name": "label",
+          "Value": "uploads/Bitmap-MEDIUM_NET-Core-Logo_2colors_Square_Boxed_RGB_0a74c747-282e-476a-8bdc-54adae8c47c6.webp"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-CBrlTpsPbpVIly+OdN0hq+Qcd4z9N/huQ6qh2YXykdA="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/Bitmap-MEDIUM_NET-Core-Logo_2colors_Square_Boxed_RGB_0a74c747-282e-476a-8bdc-54adae8c47c6.webp",
+      "AssetFile": "/home/reaksa/Documents/ASP/blog-asp-dot-net/BlogPost/wwwroot/uploads/Bitmap-MEDIUM_NET-Core-Logo_2colors_Square_Boxed_RGB_0a74c747-282e-476a-8bdc-54adae8c47c6.webp",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "6710"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/webp"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"CBrlTpsPbpVIly+OdN0hq+Qcd4z9N/huQ6qh2YXykdA=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 28 Aug 2025 02:07:44 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-CBrlTpsPbpVIly+OdN0hq+Qcd4z9N/huQ6qh2YXykdA="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/depositphotos_40045803-stock-photo-step-by-step-chalk-illustration.9p5edhrqt6.webp",
+      "AssetFile": "/home/reaksa/Documents/ASP/blog-asp-dot-net/BlogPost/wwwroot/uploads/depositphotos_40045803-stock-photo-step-by-step-chalk-illustration.webp",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "10394"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/webp"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"o6rF0sHDCCSJ7mJqQSsgZ9GdcAipO/Bdi+cJKgod27s=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 28 Aug 2025 04:08:43 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "9p5edhrqt6"
+        },
+        {
+          "Name": "label",
+          "Value": "uploads/depositphotos_40045803-stock-photo-step-by-step-chalk-illustration.webp"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-o6rF0sHDCCSJ7mJqQSsgZ9GdcAipO/Bdi+cJKgod27s="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/depositphotos_40045803-stock-photo-step-by-step-chalk-illustration.webp",
+      "AssetFile": "/home/reaksa/Documents/ASP/blog-asp-dot-net/BlogPost/wwwroot/uploads/depositphotos_40045803-stock-photo-step-by-step-chalk-illustration.webp",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "10394"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/webp"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"o6rF0sHDCCSJ7mJqQSsgZ9GdcAipO/Bdi+cJKgod27s=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 28 Aug 2025 04:08:43 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-o6rF0sHDCCSJ7mJqQSsgZ9GdcAipO/Bdi+cJKgod27s="
         }
       ]
     }

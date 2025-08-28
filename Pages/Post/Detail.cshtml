@@ -1,108 +1,43 @@
-﻿@page
+﻿@page "{id:int}"
 @model BlogPost.Pages.Post.DetailModel
 @{
-    ViewData["Title"] = "Post Detail";
+    ViewData["Title"] = Model.Post?.Title ?? "Post Detail";
 }
+<a asp-page="/Index" class="btn btn-outline-secondary">← Back to Home</a>
 
-<div class="container mt-5">
-    <div class="row">
-        <div class="col-lg-8">
-            <!-- Post content-->
-            <article>
-                <!-- Post header-->
-                <header class="mb-4">
-                    <!-- Post title-->
-                    <h1 class="fw-bolder mb-1">@Model.Post.Title</h1>
+<div class="container mt-5 blog-layout">
+    @if (Model.Post != null)
+    {
+        <div class="card mb-4">
+            <img class="card-img-top object-fit-cover"
+                 src="~/uploads/@(Model.Post.Thumbnail ?? "no-image.jpeg")"
+                 alt="Post image" />
 
-                    <!-- Post meta content-->
-                    <div class="text-muted fst-italic mb-2">
-                        Posted on @Model.Post.CreatedAt.ToString("MMMM dd, yyyy")
-                    </div>
+            <div class="card-body">
+                <div class="small text-muted">@Model.Post.CreatedAt.ToString("MMMM dd, yyyy")</div>
+                <h2 class="card-title">@Model.Post.Title</h2>
+                <p class="card-text">@Model.Post.Content</p>
 
-                    <!-- Post category-->
-                    <a class="badge bg-secondary text-decoration-none link-light"
-                       href="/posts/category/@Model.Post.Category.Id">
-                        @Model.Post.Category.Name
-                    </a>
+                @if (Model.Post.Category != null)
+                {
+                    <p class="text-muted">Category: <strong>@Model.Post.Category.Name</strong></p>
+                }
 
-                    <!-- Post tags -->
-                    @foreach (var tag in Model.Post.Tags)
-                    {
-                        <a class="badge bg-secondary text-decoration-none link-light"
-                           href="/posts/tag/@tag.Id">
-                            @tag.Name
-                        </a>
-                    }
-                </header>
-
-                <!-- Preview image figure-->
-                <figure class="mb-4 ratio ratio-16x9">
-                    @if (!string.IsNullOrEmpty(Model.Post.Thumbnail))
-                    {
-                        <img class="img-fluid rounded object-fit-cover"
-                             src="~/uploads/@Model.Post.Thumbnail"
-                             alt="thumbnail" />
-                    }
-                    else
-                    {
-                        <img class="img-fluid rounded object-fit-cover"
-                             src="~/uploads/no-image.jpeg"
-                             alt="no image" />
-                    }
-                </figure>
-
-                <!-- Post content-->
-                <section class="mb-5">
-                    <p class="fs-5 mb-4">
-                        @Html.Raw(Model.Post.Content)
+                @if (Model.Post.Tags?.Any() == true)
+                {
+                    <p class="text-muted">Tags:
+                        @foreach (var tag in Model.Post.Tags)
+                        {
+                            <span class="badge bg-secondary me-1">@tag.Name</span>
+                        }
                     </p>
-                </section>
-            </article>
-        </div>
-
-        <!-- Side widgets-->
-        <div class="col-lg-4">
-            <!-- Search widget-->
-            <div class="card mb-4">
-                <div class="card-header">Search</div>
-                <div class="card-body">
-                    <form method="get" action="/posts/search">
-                        <div class="input-group">
-                            <input class="form-control"
-                                   name="query"
-                                   type="text"
-                                   placeholder="Enter search term..."
-                                   aria-label="Search" />
-                            <button class="btn btn-primary" type="submit">
-                                Go!
-                            </button>
-                        </div>
-                    </form>
-                </div>
-            </div>
-
-            <!-- Tags widget-->
-            <div class="card mb-4">
-                <div class="card-header">Tags</div>
-                <div class="card-body">
-                    <div class="row">
-                        <div class="col-sm-6">
-                            <ul class="list-unstyled mb-0">
-                                <li><a href="/posts/tag/web-design">Web Design</a></li>
-                                <li><a href="/posts/tag/html">HTML</a></li>
-                                <li><a href="/posts/tag/freebies">Freebies</a></li>
-                            </ul>
-                        </div>
-                        <div class="col-sm-6">
-                            <ul class="list-unstyled mb-0">
-                                <li><a href="/posts/tag/javascript">JavaScript</a></li>
-                                <li><a href="/posts/tag/css">CSS</a></li>
-                                <li><a href="/posts/tag/tutorials">Tutorials</a></li>
-                            </ul>
-                        </div>
-                    </div>
-                </div>
+                }
             </div>
         </div>
-    </div>
+    }
+    else
+    {
+        <p class="text-danger">Post not found.</p>
+    }
+
 </div>

@@ -1,6 +1,7 @@
 using BlogPost.Models;
 using Microsoft.AspNetCore.Identity;
 using Microsoft.EntityFrameworkCore;
+using Microsoft.AspNetCore.Identity.EntityFrameworkCore;
 
 var builder = WebApplication.CreateBuilder(args);
 
@@ -8,19 +9,25 @@ var builder = WebApplication.CreateBuilder(args);
 var connectionString = builder.Configuration.GetConnectionString("DefaultConnection")
                        ?? throw new InvalidOperationException("Connection string 'DefaultConnection' not found.");
 
-// Add services to the container
-builder.Services.AddRazorPages();
-
 // Register AppDbContext with MySQL provider
 builder.Services.AddDbContext<AppDbContext>(options =>
-    options.UseMySql(connectionString, new MySqlServerVersion(new Version(8, 0, 36)))); // Replace with your actual MySQL version
+    options.UseMySql(connectionString, new MySqlServerVersion(new Version(8, 0, 36))));
 
-// Configure Identity with EF Core
+// Configure Identity with EF Core and custom AppUser
 builder.Services.AddDefaultIdentity<AppUser>(options =>
     {
         options.SignIn.RequireConfirmedAccount = true;
     })
     .AddEntityFrameworkStores<AppDbContext>();
+
+// Redirect unauthenticated users to login page
+builder.Services.ConfigureApplicationCookie(options =>
+{
+    options.LoginPath = "/Identity/Account/Login";
+});
+
+// Add Razor Pages
+builder.Services.AddRazorPages();
 
 var app = builder.Build();
 
@@ -36,7 +43,7 @@ app.UseStaticFiles();
 
 app.UseRouting();
 
-app.UseAuthentication(); // Required for Identity
+app.UseAuthentication();
 app.UseAuthorization();
 
 app.MapRazorPages();

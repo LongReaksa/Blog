@@ -30,8 +30,8 @@
       <RelatedAsset></RelatedAsset>
       <AssetTraitName></AssetTraitName>
       <AssetTraitValue></AssetTraitValue>
-      <Fingerprint>qrm1vu0ztn</Fingerprint>
-      <Integrity>hqA2vK14sSkFdj/xUa12ypB63Q0dkIyFOrnENWSl+Rw=</Integrity>
+      <Fingerprint>x6naegl4og</Fingerprint>
+      <Integrity>Fw46urxk68fYZz//zI9T/qGMyFX7yruMTyvT+GO9Bng=</Integrity>
       <CopyToOutputDirectory>Never</CopyToOutputDirectory>
       <CopyToPublishDirectory>PreserveNewest</CopyToPublishDirectory>
       <OriginalItemSpec>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\css\site.css'))</OriginalItemSpec>
@@ -1151,6 +1151,78 @@
       <CopyToOutputDirectory>Never</CopyToOutputDirectory>
       <CopyToPublishDirectory>PreserveNewest</CopyToPublishDirectory>
       <OriginalItemSpec>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\lib\jquery\LICENSE.txt'))</OriginalItemSpec>
+    </StaticWebAsset>
+    <StaticWebAsset Include="$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\uploads\360_F_1133415400_4v7cVNMbLL6anWBNcuYeNbuZ87BN9JvS_00571eda-6d42-4fc4-b638-0b278c17c1e8.webp'))">
+      <SourceType>Package</SourceType>
+      <SourceId>BlogPost</SourceId>
+      <ContentRoot>$(MSBuildThisFileDirectory)..\staticwebassets\</ContentRoot>
+      <BasePath>_content/BlogPost</BasePath>
+      <RelativePath>uploads/360_F_1133415400_4v7cVNMbLL6anWBNcuYeNbuZ87BN9JvS_00571eda-6d42-4fc4-b638-0b278c17c1e8.webp</RelativePath>
+      <AssetKind>All</AssetKind>
+      <AssetMode>All</AssetMode>
+      <AssetRole>Primary</AssetRole>
+      <RelatedAsset></RelatedAsset>
+      <AssetTraitName></AssetTraitName>
+      <AssetTraitValue></AssetTraitValue>
+      <Fingerprint>ijlpip49ap</Fingerprint>
+      <Integrity>Tg8UZNnUD1Bh3pLVosdrm+SxqtG5dvU+g3nYLAie3iY=</Integrity>
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+      <CopyToPublishDirectory>PreserveNewest</CopyToPublishDirectory>
+      <OriginalItemSpec>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\uploads\360_F_1133415400_4v7cVNMbLL6anWBNcuYeNbuZ87BN9JvS_00571eda-6d42-4fc4-b638-0b278c17c1e8.webp'))</OriginalItemSpec>
+    </StaticWebAsset>
+    <StaticWebAsset Include="$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\uploads\37b660cb40988dda83c8d345f62c83da_8c8f612a-e6ed-4f26-bc49-aaf84d95e790.webp'))">
+      <SourceType>Package</SourceType>
+      <SourceId>BlogPost</SourceId>
+      <ContentRoot>$(MSBuildThisFileDirectory)..\staticwebassets\</ContentRoot>
+      <BasePath>_content/BlogPost</BasePath>
+      <RelativePath>uploads/37b660cb40988dda83c8d345f62c83da_8c8f612a-e6ed-4f26-bc49-aaf84d95e790.webp</RelativePath>
+      <AssetKind>All</AssetKind>
+      <AssetMode>All</AssetMode>
+      <AssetRole>Primary</AssetRole>
+      <RelatedAsset></RelatedAsset>
+      <AssetTraitName></AssetTraitName>
+      <AssetTraitValue></AssetTraitValue>
+      <Fingerprint>bv1wufigoj</Fingerprint>
+      <Integrity>iZRBUQCoBY27dQv86RGR+qxL53QwpTjjTCWv7Wzl0zs=</Integrity>
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+      <CopyToPublishDirectory>PreserveNewest</CopyToPublishDirectory>
+      <OriginalItemSpec>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\uploads\37b660cb40988dda83c8d345f62c83da_8c8f612a-e6ed-4f26-bc49-aaf84d95e790.webp'))</OriginalItemSpec>
+    </StaticWebAsset>
+    <StaticWebAsset Include="$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\uploads\Bitmap-MEDIUM_NET-Core-Logo_2colors_Square_Boxed_RGB_0a74c747-282e-476a-8bdc-54adae8c47c6.webp'))">
+      <SourceType>Package</SourceType>
+      <SourceId>BlogPost</SourceId>
+      <ContentRoot>$(MSBuildThisFileDirectory)..\staticwebassets\</ContentRoot>
+      <BasePath>_content/BlogPost</BasePath>
+      <RelativePath>uploads/Bitmap-MEDIUM_NET-Core-Logo_2colors_Square_Boxed_RGB_0a74c747-282e-476a-8bdc-54adae8c47c6.webp</RelativePath>
+      <AssetKind>All</AssetKind>
+      <AssetMode>All</AssetMode>
+      <AssetRole>Primary</AssetRole>
+      <RelatedAsset></RelatedAsset>
+      <AssetTraitName></AssetTraitName>
+      <AssetTraitValue></AssetTraitValue>
+      <Fingerprint>kh1iygqwr3</Fingerprint>
+      <Integrity>CBrlTpsPbpVIly+OdN0hq+Qcd4z9N/huQ6qh2YXykdA=</Integrity>
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+      <CopyToPublishDirectory>PreserveNewest</CopyToPublishDirectory>
+      <OriginalItemSpec>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\uploads\Bitmap-MEDIUM_NET-Core-Logo_2colors_Square_Boxed_RGB_0a74c747-282e-476a-8bdc-54adae8c47c6.webp'))</OriginalItemSpec>
+    </StaticWebAsset>
+    <StaticWebAsset Include="$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\uploads\depositphotos_40045803-stock-photo-step-by-step-chalk-illustration.webp'))">
+      <SourceType>Package</SourceType>
+      <SourceId>BlogPost</SourceId>
+      <ContentRoot>$(MSBuildThisFileDirectory)..\staticwebassets\</ContentRoot>
+      <BasePath>_content/BlogPost</BasePath>
+      <RelativePath>uploads/depositphotos_40045803-stock-photo-step-by-step-chalk-illustration.webp</RelativePath>
+      <AssetKind>All</AssetKind>
+      <AssetMode>All</AssetMode>
+      <AssetRole>Primary</AssetRole>
+      <RelatedAsset></RelatedAsset>
+      <AssetTraitName></AssetTraitName>
+      <AssetTraitValue></AssetTraitValue>
+      <Fingerprint>9p5edhrqt6</Fingerprint>
+      <Integrity>o6rF0sHDCCSJ7mJqQSsgZ9GdcAipO/Bdi+cJKgod27s=</Integrity>
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+      <CopyToPublishDirectory>PreserveNewest</CopyToPublishDirectory>
+      <OriginalItemSpec>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\uploads\depositphotos_40045803-stock-photo-step-by-step-chalk-illustration.webp'))</OriginalItemSpec>
     </StaticWebAsset>
   </ItemGroup>
 </Project>
